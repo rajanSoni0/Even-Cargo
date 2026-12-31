@@ -1,3 +1,5 @@
+import presence from '../../assets/maps/presence.png'
+import LocationMap from './LocationMap.jsx'
 import scooterGroup from '../../assets/photos/even-cargo-scooter-group.webp'
 import EditorialIntro from '../../components/ui/EditorialIntro.jsx'
 import MetricList from '../../components/ui/MetricList.jsx'
@@ -14,9 +16,21 @@ function ImpactNumbers() {
           <MetricList metrics={metrics.slice(0, 3)} className="impact-numbers-metrics" />
           <div className="impact-footprint">
             <MetricList metrics={metrics.slice(3)} />
-            <p className="editorial-note">City map pending verified employment locations.</p>
           </div>
         </div>
+        <details className="published-presence">
+          <summary>Even Cargo’s published presence map · 10 cities</summary>
+          <figure>
+            <img src={presence} width="626" height="608" loading="lazy" alt="" />
+            <figcaption>
+              <p>The map on <a className="underline" href="https://evencargo.in/">Even Cargo’s website</a> names ten cities. The 18-city employment figure above is a separate measure.</p>
+              <ul role="list">
+                {impactSections.numbers.publishedCities.map(city => <li key={city}>{city}</li>)}
+              </ul>
+            </figcaption>
+          </figure>
+        </details>
+        <LocationMap />
       </div>
     </section>
   )

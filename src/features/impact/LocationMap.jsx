@@ -1,0 +1,96 @@
+import { useState } from 'react'
+import { impactSections } from '../../content/impact.js'
+import { Link } from 'react-router'
+import india from '../../assets/maps/india.svg'
+
+// Approximate city points in the outline’s 612 × 696 viewBox.
+const groups = [
+  {
+    title: "Women’s stories",
+    target: '#womens-stories',
+    locations: [
+      { name: 'Ludhiana', point: [153, 158] },
+      { name: 'Delhi', point: [185, 211] },
+      { name: 'Udaipur', point: [111, 299] },
+      { name: 'Indore', point: [154, 342] },
+      { name: 'Nagpur', point: [222, 382] },
+      { name: 'Beed', point: [154, 432] },
+      { name: 'Cuttack', point: [359, 398] },
+    ],
+  },
+  {
+    title: 'GIZ India research',
+    target: '#giz-india',
+    locations: [
+      { name: 'Surat', point: [96, 381] },
+      { name: 'Bhubaneswar', point: [357, 404] },
+    ],
+  },
+]
+
+const locations = groups.flatMap(group => group.locations)
+const names = new Intl.ListFormat('en-IN')
+
+function cityDetail(city) {
+  const women = impactSections.stories.roster.filter(person => person.city === city)
+  if (women.length) {
+    const people = names.format(women.map(person => person.name))
+    return `${people} ${women.length === 1 ? 'is' : 'are'} featured in Even Cargo’s coffee-table book.`
+  }
+  return 'The 2026 GIZ India study examines barriers to employment for women and transgender persons in transport and logistics.'
+}
+
+export default function LocationMap() {
+  const [selected, setSelected] = useState('Delhi')
+
+  function controls(city) {
+    return {
+      type: 'button',
+      'aria-pressed': selected === city,
+      onClick: () => setSelected(city),
+    }
+  }
+
+  return (
+    <figure className="location-map">
+      <div className="map-stage" role="group" aria-label="City pins">
+        <svg viewBox="0 0 612 696" aria-hidden="true">
+          <image href={india} width="612" height="696" />
+        </svg>
+        {locations.map(({ name, point: [x, y] }) => (
+          <button key={name} {...controls(name)} aria-label={name}
+            className="city-pin" style={{ left: `${x / 612 * 100}%`, top: `${y / 696 * 100}%` }}>
+            <svg viewBox="0 0 24 32" aria-hidden="true">
+              <path fill="currentColor" stroke="#17212b" d="M12 31C9 26 1 20 1 12a11 11 0 1 1 22 0c0 8-8 14-11 19Z" />
+              <circle cx="12" cy="12" r="4" fill="#17212b" />
+            </svg>
+          </button>
+        ))}
+      </div>
+      <figcaption>
+        <h3>Stories and research across India</h3>
+        <p>Select a pin or city to explore the people and projects behind it.</p>
+        {groups.map(({ title, target, locations: cities }) => (
+          <div key={target}>
+            <Link to={target}>{title} <span aria-hidden="true">↓</span></Link>
+            <div className="city-options">
+              {cities.map(({ name }) => <button key={name} {...controls(name)}>{name}</button>)}
+            </div>
+          </div>
+        ))}
+        <div className="city-detail" role="status" aria-atomic="true">
+          {/* Stack the alternatives so the longest description reserves its space. */}
+          {locations.map(({ name }) => (
+            <div key={name} aria-hidden={selected !== name}>
+              <strong>{name}</strong>
+              <p>{cityDetail(name)}</p>
+            </div>
+          ))}
+        </div>
+        <p className="map-credit">
+          Approximate locations · Adapted from <a href="https://mapsvg.com/maps/india">MapSVG</a> via @svg-maps/india · <a href="/licenses/india-cc-by-4.0.txt">CC BY 4.0</a>
+        </p>
+      </figcaption>
+    </figure>
+  )
+}

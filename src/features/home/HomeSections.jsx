@@ -1,3 +1,6 @@
+import { Link } from 'react-router'
+import { partnerGroups } from '../../content/partners.js'
+import { projects } from '../../content/projects.js'
 import teamPhoto from '../../assets/photos/even-cargo-delivery-team.webp'
 import ActionLink from '../../components/ui/ActionLink.jsx'
 import ClosingBand from '../../components/ui/ClosingBand.jsx'
@@ -18,6 +21,7 @@ function Decade() {
             <p className="editorial-lead">{lead}</p>
             <div className="editorial-copy">
               {paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+              <ActionLink variant="text" href={siteActions.video.href}>{siteActions.video.label}</ActionLink>
             </div>
           </div>
         </div>
@@ -128,13 +132,31 @@ function Partners() {
   return (
     <section className="editorial-section" aria-labelledby="our-partners">
       <div className="page-container home-partners-grid">
-        <EditorialIntro id="our-partners" label={label} title={title} />
+        <div>
+          <EditorialIntro id="our-partners" label={label} title={title} />
+          <h3 className="mt-6 font-bold">Our work</h3>
+          <ul className="project-links" role="list">
+            {projects.map(({ id, name, year }) => (
+              <li key={id}>
+                <Link to={`/impact#${id}`}>{name} · {year} <span aria-hidden="true">→</span></Link>
+              </li>
+            ))}
+          </ul>
+        </div>
         <div>
           <ul className="partner-categories" role="list">
             {categories.map((category) => <li key={category}>{category}</li>)}
           </ul>
-          <p className="editorial-note">Partner names and logos are pending approval.</p>
+          <p className="editorial-note">The logos below follow the groupings published by <a className="underline" href="https://evencargo.in/">Even Cargo</a>.</p>
         </div>
+        <ul className="partner-artwork" role="list" aria-label="Published partner groups">
+          {partnerGroups.map(({ label, image, width, height, names }) => (
+            <li key={label}>
+              <h3>{label}</h3>
+              <img src={image} width={width} height={height} alt={names} loading="lazy" decoding="async" />
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   )

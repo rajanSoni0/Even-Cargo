@@ -117,3 +117,23 @@ Both pages use one local DM Sans variable font. Waiting for the stylesheet to re
 The homepage originally requested its main photograph only after React rendered. Both routes share one HTML file, so an unconditional preload would also download that photograph on direct Impact visits. A template keeps the link inactive until a small script checks the pathname. The browser picks the appropriate image before the app starts. Keep the candidate widths and sizes aligned with `HomeHero.jsx` when the layout changes. A future strict Content Security Policy must authorise the inline script for the preload to run.
 
 React.lazy moves the Impact page into a separate chunk. The first Impact visit requires another request and the combined JavaScript size increases slightly. Suspense wraps the routes so the layout's focus effect runs with the destination heading available on direct fragment loads. Verify with a cold visit to `/impact/#womens-stories`.
+
+### D15 · Identify the source of each location
+
+The PDF gives a total of 18 employment cities without naming them. The approved interim map shows the places it does name, grouped by stories and GIZ research. Numbers link approximate positions to readable city names, with links to the source sections. A local SVG avoids a map service and limits the precision to city level. The source data still needs confirmation for an employment map. Home and Impact share three project records to keep their names, dates and links consistent.
+
+### D16 · Keep published artwork in its original groups
+
+Use the published sheets intact for private review. The original labels avoid implying a government endorsement or guessing which funding or knowledge organisations belong in a different group. The public presence map opens on demand with a text list. Keeping it separate preserves the meaning of the employment statistic and story locations.
+
+### D17 · Shared footer
+
+The footer gives visitors contact details and onward links after the closing calls to action. Both routes share the published address, email and social destinations from the [Even Cargo homepage](https://evencargo.in/). Text labels keep the destinations explicit without an icon dependency. YouTube opens the supplied film. The return link focuses the header for keyboard users.
+
+### D18 · Interactive location map
+
+Native buttons overlay the local outline. One selected city drives the pin, city selector and live description. Only explicit activation changes the selection. Overlapping detail panels reserve space for the longest text at each viewport width. The city selector offers larger targets and text alternatives to map positions. Story names come from the existing roster. Pins point directly to approximate locations. Cuttack and Bhubaneswar sit half a button width to opposite sides to keep their touch targets separate.
+
+### D19 · Story preview
+
+Keep the fictional sample in its own figure and data object so no invented experience is attributed to anyone on the book roster. One sample demonstrates the layout without repeating filler across eleven entries.

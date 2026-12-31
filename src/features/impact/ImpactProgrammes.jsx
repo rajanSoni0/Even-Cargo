@@ -2,12 +2,12 @@ import EditorialIntro from '../../components/ui/EditorialIntro.jsx'
 import { impactSections } from '../../content/impact.js'
 
 function EmploymentModel() {
-  const { label, title, steps } = impactSections.model
+  const { label, title, intro, steps } = impactSections.model
 
   return (
     <section className="editorial-section surface-blue" aria-labelledby="employment-model">
       <div className="page-container">
-        <EditorialIntro id="employment-model" label={label} title={title} />
+        <EditorialIntro id="employment-model" label={label} title={title}><p>{intro}</p></EditorialIntro>
         <ol className="employment-steps" role="list">
           {steps.map((step, index) => (
             <li key={step}>
@@ -36,7 +36,7 @@ function CampaignReach({ editions }) {
             <div className="campaign-reach-detail">
               <div className="campaign-reach-label">
                 <strong>{formatReach.format(reach)}{minimum && '+'}</strong>{' '}
-                <span>across {states} states</span>
+                <span>women reached across {states} states</span>
               </div>
               <div className="campaign-track" aria-hidden="true">
                 <div className="campaign-bar" style={{ '--reach': `${reach / reference * 100}%` }} />
@@ -46,19 +46,22 @@ function CampaignReach({ editions }) {
         ))}
       </ul>
       <div className="campaign-scale" aria-hidden="true"><span>0</span><span>{formatReach.format(reference)}</span></div>
-      <p className="editorial-note">A plus sign marks a lower bound. The bars use those bounds and show campaign reach through mobilisation.</p>
+      <p className="editorial-note">These figures count women reached through mobilisation. Employment outcomes are measured separately. A plus sign marks a lower bound.</p>
     </figure>
   )
 }
 
 function Campaign() {
-  const { title, lead, intro, stages, editions } = impactSections.campaign
+  const { title, lead, intro, stageIntro, stages, editions } = impactSections.campaign
 
   return (
     <section className="editorial-section" aria-labelledby="mahila-rozgar-maah">
       <div className="page-container campaign-grid">
         <div>
-          <EditorialIntro id="mahila-rozgar-maah" title={title} lead={lead}><p>{intro}</p></EditorialIntro>
+          <EditorialIntro id="mahila-rozgar-maah" title={title} lead={lead}>
+            <p>{intro}</p>
+            <p>{stageIntro}</p>
+          </EditorialIntro>
           <dl className="campaign-stages">
             {stages.map((stage) => (
               <div key={stage.title}>
@@ -86,7 +89,7 @@ function Inclusion() {
             <li key={project.name}>
               <time dateTime={project.year}>{project.year}</time>
               <div>
-                <h3>{project.name}</h3>
+                <h3 id={project.id} tabIndex={-1}>{project.name}</h3>
                 <p>{project.description}</p>
               </div>
             </li>

@@ -416,3 +416,230 @@
   margin-block-start: var(--space-4);
   color: var(--color-muted);
 }
+
+.location-map {
+  display: grid;
+  align-items: center;
+  gap: var(--space-6);
+  margin-block-start: var(--space-8);
+  padding-block-start: var(--space-8);
+  border-top: 1px solid var(--editorial-rule);
+}
+
+.map-stage {
+  position: relative;
+  width: min(100%, 34rem);
+  margin-inline: auto;
+}
+
+.map-stage > svg {
+  width: 100%;
+}
+
+.location-map button {
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.location-map button:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 2px;
+}
+
+.city-pin {
+  position: absolute;
+  --size: clamp(24px, 8.5%, 36px);
+  width: var(--size);
+  border-radius: 50%;
+  aspect-ratio: 1;
+  transform: translate(-50%, -100%);
+  display: grid;
+  place-items: end center;
+  color: #e7f3ff;
+}
+
+.city-pin svg {
+  width: 68%;
+}
+
+/* Separate the two neighbouring Odisha targets at every map scale. */
+.city-pin[aria-label="Cuttack"] {
+  transform: translate(0, -100%);
+}
+
+.city-pin[aria-label="Bhubaneswar"] {
+  transform: translate(-100%, -100%);
+}
+
+.city-pin[aria-pressed="true"] {
+  color: var(--color-brand-orange);
+}
+
+.location-map figcaption {
+  display: grid;
+  gap: 1rem;
+  max-width: 52ch;
+}
+
+.location-map h3 {
+  font-size: var(--text-subhead);
+  font-weight: 700;
+}
+
+.location-map a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.location-map div a {
+  display: inline-block;
+  padding-block: var(--space-2);
+  font-weight: 700;
+}
+
+.city-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.city-options button {
+  min-height: 44px;
+  padding: 0.35rem 0.9rem;
+  border: 1px solid #7690a9;
+  border-radius: 2rem;
+  font-size: 1rem;
+}
+
+.city-options button[aria-pressed="true"] {
+  background: var(--color-brand-orange);
+  border-color: transparent;
+  color: var(--color-ink);
+}
+
+.city-options button[aria-pressed="true"] {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.city-detail {
+  padding-inline-start: 1rem;
+  border-inline-start: 3px solid var(--color-brand-orange);
+  display: grid;
+}
+
+.city-detail > div {
+  grid-area: 1 / 1;
+}
+
+.city-detail > div[aria-hidden="true"] {
+  visibility: hidden;
+}
+
+.city-detail strong {
+  color: var(--color-brand-orange);
+  font-size: 1.25rem;
+}
+
+.map-credit {
+  color: #c4cfd9;
+  font-size: 0.8125rem;
+}
+
+@media (min-width: 768px) {
+  .location-map {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.published-presence {
+  margin-block-start: var(--space-8);
+  border-top: 1px solid var(--editorial-rule);
+}
+
+.published-presence summary {
+  padding-block: var(--space-4);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.published-presence figure {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  gap: var(--space-6);
+  align-items: center;
+}
+
+.published-presence img {
+  width: min(100%, 32rem);
+  margin-inline: auto;
+  background: white;
+}
+
+.published-presence ul {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2);
+  margin-block-start: var(--space-6);
+  overflow-wrap: anywhere;
+  font-weight: 700;
+}
+
+.stories-grid {
+  align-items: start;
+}
+
+.story-sample {
+  display: grid;
+  grid-template-columns: minmax(6rem, 30%) 1fr;
+  align-items: start;
+  gap: var(--space-4);
+  margin-block-start: var(--space-8);
+  font-size: 1rem;
+}
+
+.story-sample figcaption {
+  grid-column: 1 / -1;
+  color: var(--color-brand-orange);
+  font-weight: 700;
+}
+
+.story-portrait {
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: var(--space-2);
+  background: #284b70;
+  aspect-ratio: 3 / 4;
+  font-size: var(--text-meta);
+}
+
+.story-sample-quote {
+  border-inline-start: 2px solid var(--color-brand-orange);
+  padding-inline-start: var(--space-3);
+  margin-block-start: var(--space-4);
+  font-weight: 700;
+}
+
+@media (width < 480px) {
+  .story-sample {
+    grid-template-columns: 1fr;
+  }
+
+  .story-portrait {
+    aspect-ratio: auto;
+    padding-block: var(--space-6);
+  }
+}
+
+.story-sample h3 {
+  font-size: var(--text-subhead);
+  font-weight: 700;
+  line-height: 1.2;
+  margin-block-end: var(--space-3);
+}
+
+.story-portrait {
+  text-align: center;
+  overflow-wrap: anywhere;
+}
