@@ -218,3 +218,7 @@ Desktop                                      Narrow screens (top to bottom)
 | Get In Touch | H8 second | Confirm the public contact destination. [Current contact page](https://evencargo.in/contact) |
 
 The review wireframes can use labelled slots while we wait for cleared hero and impact-strip photography, the official logo, partner marks, map data and story materials. All seven CTA placements are specified. Approve the destination mapping separately from the layout if the partnership and contact endpoints are still pending. The [requirements register](./REQUIREMENTS.md) tracks each dependency.
+
+### Private review update for H7 and I2
+
+H7 pairs project links under Our work with the partner categories. I2 keeps employment figures together above a separate map of story and research locations. The numbered key sits alongside the map on wider screens and follows it on mobile. Both groups link to their source sections.

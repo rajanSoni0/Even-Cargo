@@ -117,3 +117,7 @@ Both pages use one local DM Sans variable font. Waiting for the stylesheet to re
 The homepage originally requested its main photograph only after React rendered. Both routes share one HTML file, so an unconditional preload would also download that photograph on direct Impact visits. A template keeps the link inactive until a small script checks the pathname. The browser picks the appropriate image before the app starts. Keep the candidate widths and sizes aligned with `HomeHero.jsx` when the layout changes. A future strict Content Security Policy must authorise the inline script for the preload to run.
 
 React.lazy moves the Impact page into a separate chunk. The first Impact visit requires another request and the combined JavaScript size increases slightly. Suspense wraps the routes so the layout's focus effect runs with the destination heading available on direct fragment loads. Verify with a cold visit to `/impact/#womens-stories`.
+
+### D15 · Identify the source of each location
+
+The PDF gives a total of 18 employment cities without naming them. The approved interim map shows the places it does name, grouped by stories and GIZ research. Numbers link approximate positions to readable city names, with links to the source sections. A local SVG avoids a map service and limits the precision to city level. The source data still needs confirmation for an employment map. Home and Impact share three project records to keep their names, dates and links consistent.

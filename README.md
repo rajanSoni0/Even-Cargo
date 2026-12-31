@@ -37,7 +37,7 @@ Open the URL printed by Vite. `/` loads the Homepage and `/impact` loads Our Imp
 | Favicon | The published Even Cargo favicon. [Even Cargo favicon](https://evencargo.in/favicon.png) |
 | DM Sans | Self-hosted Latin variable font for weights 400–700. The SIL Open Font License is included in `public/licenses/DM-Sans-OFL.txt`. [Google Fonts CSS](https://fonts.googleapis.com/css2?family=DM+Sans:wght@400..700&display=swap) |
 
-Confirm image and mark reuse permissions, subject clearance and the official master mark before public deployment. The preview retains the verified total of 18 cities and labels the missing city map. It lists the supplied story names and cities while awaiting original portraits, narratives and quotations. The partnership section identifies the three groups and awaits an approved roster and logos.
+Confirm image and mark reuse permissions, subject clearance and the official master mark before public deployment. The preview retains the verified total of 18 cities and maps the seven story cities and two research locations separately from the employment measure. It lists the supplied story names and cities while awaiting original portraits, narratives and quotations. The partnership section identifies the three groups and awaits an approved roster and logos.
 
 **Explore Our Work** goes to `/#what-we-do`. **Partner With Us** opens an email draft to Even Cargo’s previously published `contact@evencargo.in`, with `Partnership enquiry` as the subject. **Get In Touch** opens a general draft to the same address. The previously published contact form returned HTTP 404 during verification. Confirm the preferred intake and mailbox before release. [Previous contact page](https://evencargo.in/contact)
 
@@ -56,3 +56,7 @@ Confirm image and mark reuse permissions, subject clearance and the official mas
 ## Cloudflare Pages handoff
 
 After release approval, use the repository root, Node 24, build command `npm run build` and output directory `dist`. Keep the default Pages single-page application fallback by leaving out a top-level `404.html`. On a private staging deployment, reload `/impact/` and `/#what-we-do` directly and verify the rendered content and focus before release. Local Vite preview only verifies the local build.
+
+### Places and projects
+
+The map uses the [MapSVG India outline](https://mapsvg.com/maps/india) from [@svg-maps/india 2.0.0](https://www.npmjs.com/package/@svg-maps/india/v/2.0.0), recoloured with approximate numbered positions and a text key. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Verify the outline and employment data with Even Cargo before release. The assignment supplies the city names in Impact sections 8 and 9. Shared project data in `src/content/projects.js` links the homepage to the corresponding research descriptions.

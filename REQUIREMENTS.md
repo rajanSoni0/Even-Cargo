@@ -4,7 +4,7 @@
 
 **Requirements analysis, brand research and design baseline approved.** This register covers all six physical pages of the [Software Developer Assignment](./Software%20Developer%20Assignment.pdf). The PDF supplies the final page content. The project brief supplies the routes, stack, design approach, documentation and approval milestones. The [brand audit](./BRAND_AUDIT.md) records what the live site shows and where that evidence informs the redesign. The [design system](./DESIGN_SYSTEM.md), [wireframes](./WIREFRAMES.md) and [decision log](./DECISIONS.md) record the baseline and milestone refinements.
 
-The deliverable is a responsive Homepage (`/`) and Our Impact page (`/impact`). All 18 sections are present in the private preview. H7 shows the partner categories, I2 shows the aggregate city count, and I9 shows the source roster. Final logos, the verified city map, story materials and rights clearances remain open for release. [Implementation overview](./README.md)
+The deliverable is a responsive Homepage (`/`) and Our Impact page (`/impact`). All 18 sections are present in the private preview. H7 shows the partner categories, I2 shows the aggregate city count and a contextual map, and I9 shows the source roster. Final logos, the verified city map, story materials and rights clearances remain open for release. [Implementation overview](./README.md)
 
 Use the PDF as the verbatim copy reference during implementation. The tables below are a content and acceptance checklist. The `<text>KEY HOMEPAGE IMPACT STRIP</text>` line identifies the strip for the designer. Treat the PDF's section numbers, page labels and CTA brackets as document notation.
 
@@ -100,7 +100,7 @@ All seven placements and labels come from the PDF. The preview uses the internal
 | Official Even Cargo logo files or brand guidance | Confirm which mark and versions the assignment may use, ideally from the organisation’s master files. | The preview uses the pin cropped from the prior live-site logo beside the organisation’s name in text. |
 | Approved partner roster and files | H7 needs corporate, government and development partner names, classification and approved artwork. Obtain the roster from Even Cargo. | Keep the section and label the logo area as pending. |
 | Coffee-table book excerpts and story portraits | I9 needs each original narrative, quotation, identified portrait and publication approval. | I9 shows the 11 supplied names and cities with an explicit notice for the pending portraits, narratives and quotes. |
-| Verified city data and map asset | I2 needs the 18 employment-footprint city names and locations for plotting, plus an approved India base map. City-level counts or dates would need their own verified source if displayed. | Show **18 Cities** with a labelled map placeholder. Treat the story cities and two GIZ study locations as context for those respective sections. |
+| Verified city data and map asset | I2 needs the 18 employment-footprint city names and locations for plotting, plus an approved India base map. City-level counts or dates would need their own verified source if displayed. | Show **18 Cities** separately from the contextual map. Treat the story cities and two GIZ study locations as context for those respective sections. |
 | Approved CTA destinations | Confirm the preferred partnership intake and general mailbox before release. | The workstreams anchor and the two email draft links are wired in all prescribed placements. |
 | Optional source notes for impact metrics | The PDF provides aggregate values and labels. It omits study dates, sample sizes, denominators and time windows for several figures, including the retention rate. | Use the supplied statements as written. Additional interpretation, roll-ups and derived metrics would require supporting data. |
 
@@ -127,3 +127,9 @@ Production preview in Chromium passed direct loads of `/`, `/impact` and `/impac
 Three mobile Lighthouse 13.9.1 runs per build on the local production preview measured a median Largest Contentful Paint of 2.3 s before and 1.9 s after the change. Median performance moved from 84 to 85, below the 90 goal. Median blocking time remained high at 580 ms, down from 600 ms. CPU warnings affected five of six runs. Accessibility, best practices and SEO stayed at 100. The initial JavaScript bundle fell from 282,447 to 271,690 bytes before compression.
 
 Chromium requested one responsive hero candidate at 390, 768 and 1440 CSS pixels. Direct Impact visits skipped the homepage photo. Cold fragment focus, navigation, keyboard and history checks passed.
+
+### Assignment comparison after private review
+
+Compared all 18 rendered sections with PDF text in order, checking CTA destinations, labels and figures separately. Restored the two approach introductions in I6 and I7 and included “women reached” for each campaign edition. I8 displays years beside project names. H7 links to those projects separately from the three partner categories. I2 maps seven distinct I9 cities and two I8 study locations with a numbered key. These links and points do not establish new partner classifications or employment sites.
+
+To finish H7, I2 and I9, request the approved partner artwork and classification, 18 employment locations and cleared book materials for all 11 women. PDF text alone cannot verify those assets. Check mailbox and asset permissions before public release.

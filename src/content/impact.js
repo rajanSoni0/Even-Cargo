@@ -1,3 +1,5 @@
+import { projects } from './projects.js'
+
 export const impactHero = {
   headline: ['10 Years.', 'Countless Journeys.'],
   lead: 'A decade of breaking barriers, building pathways and creating opportunities for women.',
@@ -51,6 +53,7 @@ export const impactSections = {
   model: {
     label: 'Our Employment Model',
     title: 'From being unemployed and underconfident to skilled, employed and confident.',
+    intro: 'Our approach brings together:',
     steps: [
       'Identification and mobilisation of women from resource-poor communities.',
       'Needs assessment and skill mapping.',
@@ -64,6 +67,7 @@ export const impactSections = {
     title: 'Mahila Rozgar Maah',
     lead: 'Taking employment opportunities to women across India.',
     intro: "Launched in 2023, Mahila Rozgar Maah is Even Cargo's annual pan-India employment mobilisation campaign.",
+    stageIntro: 'Our approach brings together three stages:',
     stages: [
       { title: 'Mobilise', description: 'Community outreach and identification of women.' },
       { title: 'Train', description: 'Industry-ready mobility and logistics training, supported by financial and digital literacy.' },
@@ -80,23 +84,7 @@ export const impactSections = {
     label: 'Institutionalising Inclusion',
     title: 'Equipping organisations to absorb more women into the workforce.',
     intro: 'Over the years, our work has expanded beyond direct employment to supporting organisations in building more inclusive workplaces.',
-    projects: [
-      {
-        name: 'Don Bosco Mondo',
-        year: '2024',
-        description: "Gender inclusion in EV skills training. Research on barriers to women's participation in EV technician training across four vocational centres.",
-      },
-      {
-        name: 'Lodha Industrial & Logistics Park',
-        year: '2025',
-        description: "Needs assessment for women's workforce participation. Research to identify barriers and develop a roadmap for gender-inclusive policies, infrastructure, recruitment and workplace practices.",
-      },
-      {
-        name: 'GIZ India',
-        year: '2026',
-        description: 'Gender-inclusive employment in transport and logistics. A multi-city study across Surat and Bhubaneswar examining barriers to employment for women and transgender persons, informing stakeholder discussions and recommendations.',
-      },
-    ],
+    projects,
   },
   stories: {
     label: "Women's Stories",

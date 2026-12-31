@@ -416,3 +416,57 @@
   margin-block-start: var(--space-4);
   color: var(--color-muted);
 }
+
+.location-map {
+  display: grid;
+  align-items: center;
+  gap: var(--space-6);
+  margin-block-start: var(--space-8);
+  padding-block-start: var(--space-8);
+  border-top: 1px solid var(--editorial-rule);
+}
+
+.location-map svg {
+  width: min(100%, 31rem);
+  margin-inline: auto;
+}
+
+.location-map figcaption {
+  display: grid;
+  gap: var(--space-4);
+  max-width: 48ch;
+}
+
+.location-map h3 {
+  font-size: var(--text-subhead);
+  font-weight: 700;
+}
+
+.location-map a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.location-map div a {
+  display: inline-block;
+  padding-block: var(--space-2);
+  font-weight: 700;
+}
+
+.location-map ol {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+  gap: var(--space-1);
+  list-style: decimal inside;
+}
+
+.location-map li::marker {
+  color: var(--color-brand-orange);
+  font-weight: 700;
+}
+
+@media (min-width: 768px) {
+  .location-map {
+    grid-template-columns: 1fr 1fr;
+  }
+}

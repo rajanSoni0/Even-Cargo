@@ -272,3 +272,11 @@
     grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
   }
 }
+
+.project-links a {
+  display: inline-block;
+  padding-block: var(--space-3);
+  color: var(--color-link);
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}

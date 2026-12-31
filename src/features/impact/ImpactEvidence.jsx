@@ -1,3 +1,4 @@
+import LocationMap from './LocationMap.jsx'
 import scooterGroup from '../../assets/photos/even-cargo-scooter-group.webp'
 import EditorialIntro from '../../components/ui/EditorialIntro.jsx'
 import MetricList from '../../components/ui/MetricList.jsx'
@@ -14,9 +15,9 @@ function ImpactNumbers() {
           <MetricList metrics={metrics.slice(0, 3)} className="impact-numbers-metrics" />
           <div className="impact-footprint">
             <MetricList metrics={metrics.slice(3)} />
-            <p className="editorial-note">City map pending verified employment locations.</p>
           </div>
         </div>
+        <LocationMap />
       </div>
     </section>
   )
