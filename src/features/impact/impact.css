@@ -14,8 +14,9 @@
 .impact-jump-nav { border-block-start: 1px solid var(--color-ink); }
 .impact-jump-nav ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .impact-jump-nav li { border-block-end: 1px solid var(--color-border); }
-.impact-jump-nav a { display: flex; min-height: 3rem; align-items: center; justify-content: space-between; gap: .5rem; color: var(--color-link); font-size: .9rem; font-weight: 700; text-underline-offset: .25em; }
+.impact-jump-nav a { display: grid; grid-template-columns: 2.25rem 1fr; min-height: 3.25rem; align-items: center; gap: .5rem; color: var(--color-ink); font-size: .9rem; font-weight: 700; text-underline-offset: .25em; }
 .impact-jump-nav a:hover, .impact-jump-nav a:focus-visible { text-decoration: underline; }
+.impact-jump-number { color: var(--color-link); font-size: .75rem; font-variant-numeric: tabular-nums; letter-spacing: .06em; }
 
 .impact-numbers { background: #eae4d9; }
 .impact-numbers .editorial-title { max-width: 17ch; }
@@ -110,13 +111,15 @@
 
 .stories-grid { align-items: start; }
 .stories-grid > div:first-child { max-width: 35rem; }
+.stories-grid .editorial-title { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; letter-spacing: -.055em; }
 .story-roster { display: grid; }
 .story-roster li { border-block-start: 1px solid var(--color-border); }
-.story-open { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 1rem; width: 100%; min-height: 3.75rem; padding-block: .7rem; text-align: start; cursor: pointer; }
+.story-open { display: grid; grid-template-columns: 2rem minmax(0, 1fr) auto; align-items: baseline; gap: 1rem; width: 100%; min-height: 4.5rem; padding-block: .85rem; text-align: start; cursor: pointer; }
 .story-open:hover strong, .story-open:focus-visible strong { color: var(--color-link); text-decoration: underline; text-underline-offset: .2em; }
-.story-open strong { font-size: clamp(1.25rem, 2vw, 1.75rem); line-height: 1.15; letter-spacing: -.04em; }
-.story-open span { color: var(--color-muted); font-size: .9rem; white-space: nowrap; }
-.story-open span::after { content: ' +'; color: var(--color-link); font-weight: 700; }
+.story-open strong { font-size: clamp(1.35rem, 2.2vw, 2rem); line-height: 1.1; letter-spacing: -.045em; }
+.story-order { color: var(--color-link); font-size: .75rem; font-variant-numeric: tabular-nums; font-weight: 700; }
+.story-city { color: var(--color-muted); font-size: .9rem; white-space: nowrap; }
+.story-city::after { content: ' +'; color: var(--color-link); font-weight: 700; }
 body:has(.story-dialog[open]) { overflow: hidden; }
 .story-dialog { width: min(68rem, calc(100vw - 1.5rem)); max-width: none; max-height: calc(100dvh - 1.5rem); margin: auto; padding: 0; overflow: auto; border: 1px solid var(--color-border); background: var(--color-paper); color: var(--color-ink); box-shadow: 0 1.5rem 4rem rgb(48 45 41 / 20%); }
 .story-dialog::backdrop { background: rgb(26 25 23 / 72%); }
@@ -128,7 +131,7 @@ body:has(.story-dialog[open]) { overflow: hidden; }
 .story-dialog-portrait img { display: block; width: min(55vw, 14rem); height: auto; }
 .story-dialog-portrait figcaption { margin-block-start: .5rem; color: var(--color-muted); font-size: .8rem; }
 .story-dialog-content { display: flex; flex-direction: column; min-width: 0; }
-.story-dialog-content h2 { font-size: clamp(3rem, 5vw, 5rem); font-weight: 700; letter-spacing: -.07em; line-height: 1; }
+.story-dialog-content h2 { font-family: Georgia, 'Times New Roman', serif; font-size: clamp(3.5rem, 6vw, 6rem); font-weight: 400; letter-spacing: -.07em; line-height: 1; }
 .story-dialog-intro { margin-block-start: 1rem; font-size: var(--text-lead); font-weight: 700; }
 .story-dialog-pending { max-width: 48ch; margin-block-start: 2rem; padding-block-start: 1rem; border-block-start: 1px solid var(--color-border); color: var(--color-muted); }
 .story-dialog-pending h3 { margin-block-end: .5rem; color: var(--color-ink); font-size: 1.1rem; }
@@ -151,7 +154,6 @@ body:has(.story-dialog[open]) { overflow: hidden; }
   .employment-layout { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }
   .employment-phase { grid-template-columns: minmax(8rem, 2fr) minmax(0, 3fr); }
   .inclusion-projects li { grid-template-columns: 8rem 1fr; }
-  .story-roster { grid-template-columns: 1fr 1fr; column-gap: 2rem; }
   .story-dialog-grid { grid-template-columns: minmax(0, 4fr) minmax(0, 5fr); }
   .story-dialog-portrait img { width: 100%; max-height: min(65vh, 38rem); object-fit: contain; object-position: top left; }
 }

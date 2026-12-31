@@ -53,7 +53,7 @@ export default function ImpactStories() {
             {roster.map(({ name, city }, index) => (
               <li key={name}>
                 <button className="story-open" type="button" onClick={(event) => openStory(index, event)} aria-label={`Open ${name}'s story preview, ${city}`}>
-                  <strong>{name}</strong><span>{city}</span>
+                  <span className="story-order" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span><strong>{name}</strong><span className="story-city">{city}</span>
                 </button>
               </li>
             ))}
@@ -81,8 +81,8 @@ export default function ImpactStories() {
                   <p>The assignment identifies {person.name} and {person.city}. Her personal narrative and direct quotation will appear here when the original material is supplied.</p>
                 </div>
                 <div className="story-dialog-navigation" aria-label="Browse women's stories">
-                  <button type="button" onClick={() => setActiveIndex(activeIndex - 1)} disabled={activeIndex === 0}>← Previous person</button>
-                  <button type="button" onClick={() => setActiveIndex(activeIndex + 1)} disabled={activeIndex === roster.length - 1}>Next person →</button>
+                  <button type="button" onClick={() => setActiveIndex(activeIndex - 1)} disabled={activeIndex === 0}>← {activeIndex === 0 ? 'Previous person' : roster[activeIndex - 1].name}</button>
+                  <button type="button" onClick={() => setActiveIndex(activeIndex + 1)} disabled={activeIndex === roster.length - 1}>{activeIndex === roster.length - 1 ? 'Next person' : roster[activeIndex + 1].name} →</button>
                 </div>
               </div>
             </div>

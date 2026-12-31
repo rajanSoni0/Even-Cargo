@@ -35,8 +35,8 @@ function ImpactIntro() {
         <p className="impact-intro-body">{description}</p>
         <nav className="impact-jump-nav" aria-label="On this page">
           <ul role="list">
-            {impactLinks.map(({ label, to }) => (
-              <li key={to}><Link to={to}>{label}</Link></li>
+            {impactLinks.map(({ label, to }, index) => (
+              <li key={to}><Link to={to}><span className="impact-jump-number">{String(index + 1).padStart(2, '0')}</span><span>{label}</span></Link></li>
             ))}
           </ul>
         </nav>

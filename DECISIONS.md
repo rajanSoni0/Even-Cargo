@@ -153,3 +153,7 @@ The earlier Impact route followed the right content order but read as separate s
 ### D23 · Story viewer preview
 
 The user requested a popup with a dummy image and Previous/Next navigation for the eleven women. A native modal dialog provides focus management, Escape closing and keyboard operation without another dependency. Each roster button opens the selected woman; the controls move through the supplied order and stop at the ends. A local SVG explicitly says that the portrait is pending. The viewer shows only the verified name and city, with a clear note that her narrative and quotation await the original coffee-table book. This makes the interaction reviewable without fabricating personal details.
+
+### D24 · Use editorial references as design principles
+
+The user supplied annual-report, documentary and social-impact website screenshots. Their useful common patterns are a clear reading path, documentary photography, strong typographic contrast and indexes that help readers move through long narratives. The Impact opening now uses a numbered section index, while the women's roster reads as a single editorial index with visible sequence numbers. A restrained serif distinguishes the story heading and modal name from the site's sans-serif data typography. These changes use Even Cargo's own copy, colors and assets, without reproducing reference layouts or visual assets.

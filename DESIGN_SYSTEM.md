@@ -126,3 +126,5 @@ Use meaningful alt text for documentary images, with verified captions and credi
 ## Editorial revision
 
 The page now uses ivory, stone, muted sage and warm charcoal as its common foundation. Orange and blue retain Even Cargo recognition in calls to action, figures and selected details. Rules, image crops and type scale carry the hierarchy. The source photographs stay prominent. The city map and footer use the same light language. This treatment keeps the PDF's section sequence and distinct impact measures.
+
+The Impact page adds a compact numbered reading index and a one-column women's roster at every viewport. The story heading and modal name use a system serif for publication-like contrast; all figures and body copy keep the existing sans-serif type. The index numbers represent reading order only, and the modal portrait remains visibly labelled as a placeholder.
