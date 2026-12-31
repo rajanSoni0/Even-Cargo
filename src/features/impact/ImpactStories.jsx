@@ -42,13 +42,13 @@ export default function ImpactStories() {
 
   return (
     <section className="editorial-section surface-ink" aria-labelledby="womens-stories">
-      <div className="page-container stories-grid grid gap-8 lg:grid-cols-[5fr_6fr] lg:gap-16">
-        <div>
+      <div className="page-container stories-layout">
+        <div className="stories-header">
           <EditorialIntro id="womens-stories" label={label} title={title} />
           <p className="editorial-note">Select a name to open the story viewer. Portraits, personal narratives and quotations are preview placeholders until the original book material is available.</p>
         </div>
-        <div>
-          <h3 className="mb-4 font-bold">Women featured in the coffee-table book</h3>
+        <div className="stories-index">
+          <div className="stories-index-heading"><h3>Women featured in the coffee-table book</h3><span>11 women</span></div>
           <ul className="story-roster" aria-label="Women featured and their cities" role="list">
             {roster.map(({ name, city }, index) => (
               <li key={name}>

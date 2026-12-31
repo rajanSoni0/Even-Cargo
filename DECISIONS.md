@@ -161,3 +161,7 @@ The user supplied annual-report, documentary and social-impact website screensho
 ### D25 · Give the employment journey one alignment system
 
 At intermediate desktop widths, the previous layout squeezed the three phases into a narrow right column beside an oversized heading and photograph. The heading and image now share the opening row, and the three phases run across the full width below them. Each phase uses the same label and step columns, with the six PDF steps unchanged. On mobile, the same elements follow in reading order. This makes the process legible without adding decorative cards or new assets.
+
+### D26 · Give the women's index the full section width
+
+The story heading previously occupied a mostly empty left column while all eleven names were compressed into the right. The heading and source note now share the opening row; the index runs below across the full width. Two readable columns fit on desktop, while mobile keeps one column and the same source order. All names still open the existing modal viewer.

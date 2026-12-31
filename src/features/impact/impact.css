@@ -108,10 +108,14 @@
 .inclusion-projects time { color: var(--color-link); font-size: clamp(2rem, 3vw, 3rem); font-weight: 700; line-height: 1; letter-spacing: -.05em; }
 .inclusion-projects p { max-width: 63ch; margin-block-start: .5rem; color: var(--color-muted); }
 
-.stories-grid { align-items: start; }
-.stories-grid > div:first-child { max-width: 35rem; }
-.stories-grid .editorial-title { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; letter-spacing: -.055em; }
-.story-roster { display: grid; }
+.stories-header { display: grid; align-items: end; gap: 1.5rem 4rem; }
+.stories-header .editorial-note { max-width: 43ch; margin-block-start: 0; }
+.stories-header .editorial-title { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; letter-spacing: -.055em; }
+.stories-index { margin-block-start: clamp(2.5rem, 6vw, 5rem); }
+.stories-index-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; padding-block: 1rem; border-block-start: 1px solid var(--color-ink); }
+.stories-index-heading h3 { font-size: clamp(1.15rem, 2vw, 1.6rem); }
+.stories-index-heading span { color: var(--color-muted); font-size: .8rem; font-weight: 700; white-space: nowrap; }
+.story-roster { display: grid; column-gap: clamp(1.5rem, 4vw, 4rem); }
 .story-roster li { border-block-start: 1px solid var(--color-border); }
 .story-open { display: grid; grid-template-columns: 2rem minmax(0, 1fr) auto; align-items: baseline; gap: 1rem; width: 100%; min-height: 4.5rem; padding-block: .85rem; text-align: start; cursor: pointer; }
 .story-open:hover strong, .story-open:focus-visible strong { color: var(--color-link); text-decoration: underline; text-underline-offset: .2em; }
@@ -155,6 +159,8 @@ body:has(.story-dialog[open]) { overflow: hidden; }
   .employment-phases { grid-column: 1 / -1; }
   .employment-phase { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }
   .inclusion-projects li { grid-template-columns: 8rem 1fr; }
+  .stories-header { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); }
+  .story-roster { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .story-dialog-grid { grid-template-columns: minmax(0, 4fr) minmax(0, 5fr); }
   .story-dialog-portrait img { width: 100%; max-height: min(65vh, 38rem); object-fit: contain; object-position: top left; }
 }
