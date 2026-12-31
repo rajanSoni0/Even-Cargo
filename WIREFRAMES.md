@@ -222,3 +222,7 @@ The review wireframes can use labelled slots while we wait for cleared hero and 
 ### Private review update for H7 and I2
 
 H7 pairs project links under Our work with the partner categories. I2 keeps employment figures together above a separate map of story and research locations. The numbered key sits alongside the map on wider screens and follows it on mobile. Both groups link to their source sections.
+
+### Published artwork in private review
+
+H7 has a full-width responsive row of four published partner groups below the project and category columns. I2 places the expandable official presence graphic and city list between the metrics and contextual map.

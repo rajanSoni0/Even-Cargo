@@ -1,4 +1,5 @@
 import { Link } from 'react-router'
+import { partnerGroups } from '../../content/partners.js'
 import { projects } from '../../content/projects.js'
 import teamPhoto from '../../assets/photos/even-cargo-delivery-team.webp'
 import ActionLink from '../../components/ui/ActionLink.jsx'
@@ -145,8 +146,16 @@ function Partners() {
           <ul className="partner-categories" role="list">
             {categories.map((category) => <li key={category}>{category}</li>)}
           </ul>
-          <p className="editorial-note">Partner names and logos are pending approval.</p>
+          <p className="editorial-note">The logos below follow the groupings published by <a className="underline" href="https://evencargo.in/">Even Cargo</a>.</p>
         </div>
+        <ul className="partner-artwork" role="list" aria-label="Published partner groups">
+          {partnerGroups.map(({ label, image, width, height, names }) => (
+            <li key={label}>
+              <h3>{label}</h3>
+              <img src={image} width={width} height={height} alt={names} loading="lazy" decoding="async" />
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   )

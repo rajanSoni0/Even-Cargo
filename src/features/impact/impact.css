@@ -470,3 +470,36 @@
     grid-template-columns: 1fr 1fr;
   }
 }
+
+.published-presence {
+  margin-block-start: var(--space-8);
+  border-top: 1px solid var(--editorial-rule);
+}
+
+.published-presence summary {
+  padding-block: var(--space-4);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.published-presence figure {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  gap: var(--space-6);
+  align-items: center;
+}
+
+.published-presence img {
+  width: min(100%, 32rem);
+  margin-inline: auto;
+  background: white;
+}
+
+.published-presence ul {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2);
+  margin-block-start: var(--space-6);
+  overflow-wrap: anywhere;
+  font-weight: 700;
+}

@@ -8,6 +8,10 @@ export const impactHero = {
 
 export const impactSections = {
   numbers: {
+    publishedCities: [
+      'Ahmedabad', 'Ajmer', 'Chandigarh', 'Delhi', 'Hyderabad',
+      'Jodhpur', 'Ludhiana', 'Nagpur', 'Noida', 'Udaipur',
+    ],
     title: 'Our Impact by the Numbers',
     metrics: [
       { value: '10,821', label: 'Women placed in last-mile logistics and supply chain roles across India.' },

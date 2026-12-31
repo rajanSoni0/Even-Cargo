@@ -121,3 +121,7 @@ React.lazy moves the Impact page into a separate chunk. The first Impact visit r
 ### D15 · Identify the source of each location
 
 The PDF gives a total of 18 employment cities without naming them. The approved interim map shows the places it does name, grouped by stories and GIZ research. Numbers link approximate positions to readable city names, with links to the source sections. A local SVG avoids a map service and limits the precision to city level. The source data still needs confirmation for an employment map. Home and Impact share three project records to keep their names, dates and links consistent.
+
+### D16 · Keep published artwork in its original groups
+
+Use the published sheets intact for private review. The original labels avoid implying a government endorsement or guessing which funding or knowledge organisations belong in a different group. The public presence map opens on demand with a text list. Keeping it separate preserves the meaning of the employment statistic and story locations.
