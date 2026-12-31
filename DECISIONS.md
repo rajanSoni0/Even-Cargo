@@ -145,3 +145,7 @@ The previous navy and blue section blocks dominated the documentary photographs 
 ### D21 · Use Tailwind for structural layout
 
 Tailwind 4 was installed but only a few utilities appeared in the components. The hero and the main two-column compositions now declare their responsive grids, alignment and gaps in JSX. The shared metric list also uses utilities. Tailwind's theme aliases point to the existing editorial color tokens, while the remaining CSS handles distinctive typography, map geometry and component details. This makes the responsive structure visible where each section is rendered and reduces duplicate layout CSS without changing the design.
+
+### D22 · Recompose the Impact narrative
+
+The earlier Impact route followed the right content order but read as separate sections with similar treatments. A rider team photograph now anchors the opening, followed by a compact reading guide and a report-style evidence sequence. The three Beyond Income measures share one list and the same type treatment. The six PDF employment steps are grouped into mobilisation, capability building and employment, with their original wording and order intact. A single Impact stylesheet defines the page rhythm and responsive layouts. The contextual map remains clearly distinct from the 18-city employment total because the PDF does not supply the full city roster. The women's list remains an accessible source index until the original book materials are available. This avoids attributing invented stories to real people.

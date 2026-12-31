@@ -142,4 +142,6 @@ The shared footer extends the approved design outside the 18 assignment sections
 
 The interactive map supersedes the numbered key. The original employment data dependency remains open and is tracked in the README.
 
+The latest Impact visual pass replaces the intro with an authentic delivery-team photograph, gives the evidence sections a consistent editorial rhythm, unifies the 89%, 78% and 91% treatment, and groups all six original employment steps into three phases. Browser checks at 390px, 768px and 1440px found no horizontal overflow or page errors. Map and individual profile completion remain blocked by the source materials listed above.
+
 The private preview lists the eleven names and cities supplied by the brief. Original portraits, narratives and quotations remain unavailable.

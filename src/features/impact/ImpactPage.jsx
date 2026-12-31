@@ -3,6 +3,7 @@ import ClosingBand from '../../components/ui/ClosingBand.jsx'
 import EditorialIntro from '../../components/ui/EditorialIntro.jsx'
 import { impactHero, impactSections } from '../../content/impact.js'
 import { siteActions } from '../../content/site.js'
+import teamPhoto from '../../assets/photos/even-cargo-delivery-team.webp'
 import ImpactEvidence from './ImpactEvidence.jsx'
 import ImpactProgrammes from './ImpactProgrammes.jsx'
 import './impact.css'
@@ -18,24 +19,28 @@ function ImpactIntro() {
   const { headline, lead, description } = impactHero
 
   return (
-    <section className="impact-intro page-container" aria-labelledby="impact-heading">
-      <div className="impact-intro-grid grid items-end gap-8 lg:grid-cols-[7fr_4fr] lg:gap-16">
-        <div>
-          <p className="editorial-label">Our Impact</p>
+    <section className="impact-intro" aria-labelledby="impact-heading">
+      <div className="page-container impact-hero-grid">
+        <div className="impact-hero-copy">
+          <p className="editorial-label">Our Impact / Ten years of work</p>
           <h1 id="impact-heading"><span>{headline[0]}</span>{' '}<span>{headline[1]}</span></h1>
-        </div>
-        <div className="impact-intro-copy">
           <p className="impact-intro-lead">{lead}</p>
-          <p className="impact-intro-body">{description}</p>
         </div>
+        <figure className="impact-hero-photo">
+          <img src={teamPhoto} width="640" height="331" alt="Even Cargo delivery team members with their scooters in front of a mural." fetchPriority="high" />
+          <figcaption>Even Cargo delivery team</figcaption>
+        </figure>
       </div>
-      <nav className="impact-jump-nav" aria-label="On this page">
-        <ul className="flex flex-wrap" role="list">
-          {impactLinks.map(({ label, to }) => (
-            <li key={to}><Link to={to}>{label}<span aria-hidden="true">↓</span></Link></li>
-          ))}
-        </ul>
-      </nav>
+      <div className="page-container impact-hero-after">
+        <p className="impact-intro-body">{description}</p>
+        <nav className="impact-jump-nav" aria-label="On this page">
+          <ul role="list">
+            {impactLinks.map(({ label, to }) => (
+              <li key={to}><Link to={to}>{label}</Link></li>
+            ))}
+          </ul>
+        </nav>
+      </div>
     </section>
   )
 }

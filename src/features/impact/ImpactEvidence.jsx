@@ -16,6 +16,7 @@ function ImpactNumbers() {
           <MetricList metrics={metrics.slice(0, 3)} className="impact-numbers-metrics" />
           <div className="impact-footprint">
             <MetricList metrics={metrics.slice(3)} />
+            <p className="editorial-note">The assignment confirms the total, but does not name all 18 employment cities. The locations below are identified separately in published presence, women’s stories and research.</p>
           </div>
         </div>
         <details className="published-presence">
@@ -62,7 +63,7 @@ function WorkplaceImpact() {
   const { label, title, intro, metrics, conclusion } = impactSections.workplaces
 
   return (
-    <section className="editorial-section impact-workplaces surface-orange" aria-labelledby="workplace-outcomes">
+    <section className="editorial-section impact-workplaces" aria-labelledby="workplace-outcomes">
       <div className="page-container">
         <EditorialIntro id="workplace-outcomes" label={label} title={title}><p>{intro}</p></EditorialIntro>
         <MetricList metrics={metrics} className="workplace-metrics" />
@@ -79,10 +80,7 @@ function Agency() {
     <section className="editorial-section surface-white" aria-labelledby="beyond-income">
       <div className="page-container">
         <EditorialIntro id="beyond-income" label={label} title={title}><p>{intro}</p></EditorialIntro>
-        <div className="agency-metrics">
-          <MetricList metrics={metrics.slice(0, 1)} className="agency-feature" />
-          <MetricList metrics={metrics.slice(1)} className="metric-rows agency-rows" />
-        </div>
+        <MetricList metrics={metrics} className="agency-metrics" />
         <p className="evidence-conclusion">{conclusion}</p>
       </div>
     </section>

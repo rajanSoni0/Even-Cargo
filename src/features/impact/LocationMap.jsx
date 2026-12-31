@@ -68,7 +68,7 @@ export default function LocationMap() {
         ))}
       </div>
       <figcaption>
-        <h3>Stories and research across India</h3>
+        <h3>Places named in the stories and research</h3>
         <p>Select a pin or city to explore the people and projects behind it.</p>
         {groups.map(({ title, target, locations: cities }) => (
           <div key={target}>

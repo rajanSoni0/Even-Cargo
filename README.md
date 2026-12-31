@@ -71,4 +71,6 @@ The shared footer includes quick links, the organisation’s published address a
 
 On Our Impact, click, tap or activate a city with Enter or Space to keep it selected. The seven story cities and two GIZ study locations are separate from the 18 employment cities, whose full list awaits confirmation.
 
+The Impact route uses a photo-led editorial opening, consistent report-style figures and a three-phase visual journey built from the PDF's six employment steps. The campaign chart labels mobilisation reach independently of confirmed placements. The 18-city total remains visible, while the contextual map labels only locations whose source is known. Each woman's name opens an accessible source panel; authentic individual profiles require the original book portraits, narratives and quotations.
+
 The private preview lists the eleven names and cities supplied by the brief. Original portraits, narratives and quotations remain unavailable.
