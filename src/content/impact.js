@@ -93,6 +93,11 @@ export const impactSections = {
   stories: {
     label: "Women's Stories",
     title: 'Every number has a story.',
+    sample: {
+      title: 'Meera’s first solo delivery',
+      narrative: 'Before her first solo shift, Meera rode the route twice with her sister on the back of the scooter. They counted turns from the tea stall and drew a little star beside the blue gate on their hand-drawn map. A month later, a new rider asked Meera how to find that same gate.',
+      quote: 'I pulled the map out of my pocket. This time, I was the one giving directions.',
+    },
     roster: [
       { name: 'Sarita', city: 'Nagpur' },
       { name: 'Alina', city: 'Nagpur' },

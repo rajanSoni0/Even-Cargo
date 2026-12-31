@@ -133,3 +133,7 @@ The footer gives visitors contact details and onward links after the closing cal
 ### D18 · Interactive location map
 
 Native buttons overlay the local outline. One selected city drives the pin, city selector and live description. Only explicit activation changes the selection. Overlapping detail panels reserve space for the longest text at each viewport width. The city selector offers larger targets and text alternatives to map positions. Story names come from the existing roster. Pins point directly to approximate locations. Cuttack and Bhubaneswar sit half a button width to opposite sides to keep their touch targets separate.
+
+### D19 · Story preview
+
+Keep the fictional sample in its own figure and data object so no invented experience is attributed to anyone on the book roster. One sample demonstrates the layout without repeating filler across eleven entries.

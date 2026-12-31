@@ -141,3 +141,5 @@ H7 now includes all 14 marks from the four public logo sheets with descriptive a
 The shared footer extends the approved design outside the 18 assignment sections. It keeps the required closing actions on both routes.
 
 The interactive map supersedes the numbered key. The original employment data dependency remains open and is tracked in the README.
+
+The private assignment preview shows one clearly labelled fictional example, Meera’s first solo delivery. The narrative, quotation and portrait placeholder are illustrative. Replace the example with approved original material before public release. The eleven book entries retain their supplied names and cities.

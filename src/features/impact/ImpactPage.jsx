@@ -41,19 +41,37 @@ function ImpactIntro() {
 }
 
 function Stories() {
-  const { label, title, roster } = impactSections.stories
+  const { label, title, sample, roster } = impactSections.stories
 
   return (
     <section className="editorial-section surface-ink" aria-labelledby="womens-stories">
       <div className="page-container stories-grid">
-        <EditorialIntro id="womens-stories" label={label} title={title}>
-          <p>The portraits, personal narratives and quotations from the coffee-table book are pending approval.</p>
-        </EditorialIntro>
-        <ul className="story-roster" aria-label="Women featured and their cities" role="list">
-          {roster.map(({ name, city }) => (
-            <li key={name}><strong>{name}</strong>{' '}<span>{city}</span></li>
-          ))}
-        </ul>
+        <div>
+          <EditorialIntro id="womens-stories" label={label} title={title} />
+          <figure className="story-sample">
+            <figcaption>Fictional example · Written for this assignment</figcaption>
+            <div className="story-portrait">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+                <circle cx="24" cy="15" r="9" />
+                <path d="M6 43a18 16 0 0 1 36 0" />
+              </svg>
+              Sample portrait
+            </div>
+            <div>
+              <h3>{sample.title}</h3>
+              <p>{sample.narrative}</p>
+              <p className="story-sample-quote">“{sample.quote}”</p>
+            </div>
+          </figure>
+        </div>
+        <div>
+          <h3 className="mb-4 font-bold">Women featured in the coffee-table book</h3>
+          <ul className="story-roster" aria-label="Women featured and their cities" role="list">
+            {roster.map(({ name, city }) => (
+              <li key={name}><strong>{name}</strong>{' '}<span>{city}</span></li>
+            ))}
+          </ul>
+        </div>
       </div>
     </section>
   )

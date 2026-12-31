@@ -70,3 +70,5 @@ The homepage decade section links to the [supplied YouTube video](https://www.yo
 The shared footer includes quick links, the organisation’s published address and email, social links and a keyboard-accessible return to the header. Contact and social data live in `src/content/site.js`.
 
 On Our Impact, click, tap or activate a city with Enter or Space to keep it selected. The seven story cities and two GIZ study locations are separate from the 18 employment cities, whose full list awaits confirmation.
+
+The private assignment preview shows one clearly labelled fictional example, Meera’s first solo delivery. The narrative, quotation and portrait placeholder are illustrative. Replace the example with approved original material before public release. The eleven book entries retain their supplied names and cities.

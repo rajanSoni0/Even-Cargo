@@ -584,3 +584,62 @@
   overflow-wrap: anywhere;
   font-weight: 700;
 }
+
+.stories-grid {
+  align-items: start;
+}
+
+.story-sample {
+  display: grid;
+  grid-template-columns: minmax(6rem, 30%) 1fr;
+  align-items: start;
+  gap: var(--space-4);
+  margin-block-start: var(--space-8);
+  font-size: 1rem;
+}
+
+.story-sample figcaption {
+  grid-column: 1 / -1;
+  color: var(--color-brand-orange);
+  font-weight: 700;
+}
+
+.story-portrait {
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: var(--space-2);
+  background: #284b70;
+  aspect-ratio: 3 / 4;
+  font-size: var(--text-meta);
+}
+
+.story-sample-quote {
+  border-inline-start: 2px solid var(--color-brand-orange);
+  padding-inline-start: var(--space-3);
+  margin-block-start: var(--space-4);
+  font-weight: 700;
+}
+
+@media (width < 480px) {
+  .story-sample {
+    grid-template-columns: 1fr;
+  }
+
+  .story-portrait {
+    aspect-ratio: auto;
+    padding-block: var(--space-6);
+  }
+}
+
+.story-sample h3 {
+  font-size: var(--text-subhead);
+  font-weight: 700;
+  line-height: 1.2;
+  margin-block-end: var(--space-3);
+}
+
+.story-portrait {
+  text-align: center;
+  overflow-wrap: anywhere;
+}
