@@ -1,0 +1,66 @@
+:root {
+  --color-brand-orange: #f79f2d;
+  --color-brand-blue: #3375cf;
+  --color-ink: #17212b;
+  --color-paper: #faf8f4;
+  --color-white: #fff;
+  --color-muted: #56616c;
+  --color-border: #e2ded7;
+  --color-link: #245aa3;
+
+  --font-primary: "DM Sans", system-ui, sans-serif;
+  --text-display: clamp(2.5rem, 1.85rem + 3vw, 4.5rem);
+  --text-section: clamp(1.875rem, 1.5rem + 1.6vw, 3rem);
+  --text-subhead: clamp(1.25rem, 1.05rem + 0.75vw, 1.75rem);
+  --text-lead: clamp(1.125rem, 1rem + 0.5vw, 1.375rem);
+  --text-body: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+  --text-meta: 0.875rem;
+  --text-action: 1rem;
+  --text-stat: clamp(2.5rem, 1.5rem + 5vw, 5rem);
+  --text-stat-supporting: clamp(1.75rem, 1.3rem + 2vw, 3rem);
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-28: 7rem;
+  --space-section: clamp(3.5rem, 2.25rem + 4vw, 7rem);
+  --space-intro: clamp(2.5rem, 1.75rem + 3vw, 5rem);
+
+  --container-wide: 80rem;
+  --container-standard: 72rem;
+  --container-reading: 42rem;
+  --page-gutter: var(--space-4);
+  --grid-gap: var(--space-4);
+  --radius-control: var(--space-1);
+  --focus-width: 2px;
+  --focus-offset: 3px;
+  --motion-duration: 160ms;
+}
+
+@media (width >= 480px) {
+  :root {
+    --page-gutter: var(--space-6);
+  }
+}
+
+@media (width >= 768px) {
+  :root {
+    --page-gutter: var(--space-8);
+    --grid-gap: 1.25rem;
+  }
+}
+
+@media (width >= 1024px) {
+  :root {
+    --page-gutter: var(--space-12);
+    --grid-gap: var(--space-6);
+  }
+}
