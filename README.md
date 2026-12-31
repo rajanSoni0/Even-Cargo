@@ -1,6 +1,6 @@
 # Even Cargo redesign
 
-An internship assignment preview of Even Cargo’s Homepage and Our Impact page. The two routes cover all 18 sections in the [assignment PDF](./Software%20Developer%20Assignment.pdf), with explicit notices where source assets or city-level data are still pending.
+An internship assignment preview of Even Cargo’s Homepage and Our Impact page. The two routes cover all 18 sections of the supplied assignment, with explicit notices where source assets or city-level data are still pending.
 
 ## Local development
 
@@ -24,7 +24,7 @@ Open the URL printed by Vite. `/` loads the Homepage and `/impact` loads Our Imp
 | `src/components/ui/` | Shared CTA styles, section introductions, semantic metric lists and closing sections. |
 | `src/features/` and `src/content/` | Route-specific editorial layouts and static modules for the copy, metric labels, dates, rosters and link destinations. Campaign bars use CSS and the four supplied reach figures. |
 | `src/styles/` | Tailwind 4 via `@tailwindcss/vite`, theme aliases for editorial colors, shared type tokens, detailed component styles, focus states and reduced-motion-aware CTA transitions. Responsive grids and spacing for the main sections use Tailwind utilities in JSX. |
-| `src/assets/` and `public/` | Local documentary photos, cropped brand pin, DM Sans font, favicon and license notice. |
+| `src/assets/` and `public/` | Local documentary photos, cropped brand pin, DM Sans font and favicon. Source credits are below. |
 
 ## Preview assets and destinations
 
@@ -35,7 +35,7 @@ Open the URL printed by Vite. `/` loads the Homepage and `/impact` loads Our Imp
 | Impact mobility section, scooter group WebP | A format conversion of the published 700 × 413 group photograph. It illustrates mobility without identifying anyone in the story roster. [Even Cargo scooter group](https://evencargo.in/static/media/vision.a3ed109ace136bb8a5cc.png) |
 | Header and footer pin | Cropped the pin from the existing header PNG and paired it with a live-text name. [Even Cargo original logo](https://evencargo.in/static/media/even-cargo-logo.c9ecb4a2e0830bea9a45.png) |
 | Favicon | The published Even Cargo favicon. [Even Cargo favicon](https://evencargo.in/favicon.png) |
-| DM Sans | Self-hosted Latin variable font for weights 400–700. The SIL Open Font License is included in `public/licenses/DM-Sans-OFL.txt`. [Google Fonts CSS](https://fonts.googleapis.com/css2?family=DM+Sans:wght@400..700&display=swap) |
+| DM Sans | Self-hosted Latin variable font for weights 400–700. Copyright and SIL Open Font License terms are included at the end of this README. [Google Fonts CSS](https://fonts.googleapis.com/css2?family=DM+Sans:wght@400..700&display=swap) |
 
 Confirm image and mark reuse permissions, subject clearance and the official master mark before public deployment. The preview retains the verified total of 18 cities and maps the seven story cities and two research locations separately from the employment measure. It lists the supplied story names and cities while awaiting original portraits, narratives and quotations. The partnership section shows the published logo groups separately from the three requested categories. Confirm classifications and reuse before release.
 
@@ -79,3 +79,101 @@ On Our Impact, click, tap or activate a city with Enter or Space to keep it sele
 The Impact route uses a photo-led editorial opening, consistent report-style figures and a three-phase visual journey built from the PDF's six employment steps. The campaign chart labels mobilisation reach independently of confirmed placements. The 18-city total remains visible, while the contextual map labels only locations whose source is known. Each woman's name opens a modal story preview with a labelled placeholder portrait and Previous/Next controls. Authentic individual profiles require the original book portraits, narratives and quotations.
 
 The private preview lists the eleven names and cities supplied by the brief. Original portraits, narratives and quotations remain unavailable.
+
+## DM Sans font license
+
+```text
+Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+```

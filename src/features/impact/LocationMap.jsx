@@ -88,7 +88,7 @@ export default function LocationMap() {
           ))}
         </div>
         <p className="map-credit">
-          Approximate locations · Adapted from <a href="https://mapsvg.com/maps/india">MapSVG</a> via @svg-maps/india · <a href="/licenses/india-cc-by-4.0.txt">CC BY 4.0</a>
+          Approximate locations · Adapted from <a href="https://mapsvg.com/maps/india">MapSVG</a> via @svg-maps/india · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
         </p>
       </figcaption>
     </figure>
