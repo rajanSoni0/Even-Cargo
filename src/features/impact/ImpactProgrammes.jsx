@@ -16,11 +16,11 @@ function EmploymentModel() {
       <div className="page-container employment-layout">
         <div className="employment-heading">
           <EditorialIntro id="employment-model" label={label} title={title}><p>{intro}</p></EditorialIntro>
-          <figure className="employment-photo">
-            <img src={riderPhoto} width="800" height="533" loading="lazy" decoding="async" alt="An Even Cargo delivery associate on her scooter." />
-            <figcaption>Mobility opens a path to work. Photograph from Even Cargo.</figcaption>
-          </figure>
         </div>
+        <figure className="employment-photo">
+          <img src={riderPhoto} width="800" height="533" loading="lazy" decoding="async" alt="An Even Cargo delivery associate on her scooter." />
+          <figcaption>Mobility opens a path to work. Photograph from Even Cargo.</figcaption>
+        </figure>
         <div className="employment-phases">
           {journeyPhases.map(({ title: phase, steps: indices, note }, phaseIndex) => (
             <section className="employment-phase" key={phase} aria-label={`${phase} phase`}>

@@ -73,19 +73,18 @@
 .agency-metrics .metric-value { color: var(--color-link); font-size: clamp(4rem, 7vw, 7rem); }
 .agency-metrics .metric-label { max-width: 22ch; }
 
-.employment-layout { display: grid; gap: clamp(2rem, 6vw, 6rem); }
-.employment-heading .editorial-title { max-width: 14ch; }
-.employment-photo { margin-block-start: clamp(2rem, 5vw, 4rem); }
+.employment-layout { display: grid; gap: clamp(2rem, 5vw, 4rem); align-items: start; }
+.employment-heading .editorial-title { max-width: 18ch; font-size: clamp(2.25rem, 4vw, 4rem); }
 .employment-photo img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 70% center; }
 .employment-phases { border-block-start: 1px solid var(--color-ink); }
-.employment-phase { display: grid; gap: 1.25rem; padding-block: clamp(1.5rem, 3vw, 2.5rem); border-block-end: 1px solid var(--color-border); }
+.employment-phase { display: grid; gap: 1.5rem; padding-block: clamp(1.75rem, 3vw, 2.75rem); border-block-end: 1px solid var(--color-border); }
 .employment-phase-heading span { color: var(--color-link); font-size: .8rem; font-weight: 700; letter-spacing: .08em; }
-.employment-phase-heading h3 { margin-block: .4rem; font-size: clamp(1.6rem, 2.4vw, 2.3rem); }
-.employment-phase-heading p { max-width: 23ch; color: var(--color-muted); font-size: .9rem; }
+.employment-phase-heading h3 { margin-block: .4rem; font-size: clamp(2rem, 3vw, 3rem); }
+.employment-phase-heading p { max-width: 28ch; color: var(--color-muted); font-size: 1rem; }
 .employment-steps { gap: 0; }
-.employment-steps li { display: grid; grid-template-columns: 2rem 1fr; gap: 1rem; padding-block: .75rem; border-block-start: 1px solid var(--color-border); }
+.employment-steps li { display: grid; grid-template-columns: 2rem 1fr; gap: 1rem; padding-block: .8rem; border-block-start: 1px solid var(--color-border); }
 .employment-step-number { color: var(--color-link); font-size: .9rem; font-weight: 700; font-variant-numeric: tabular-nums; }
-.employment-steps p { max-width: 34ch; font-weight: 500; line-height: 1.4; }
+.employment-steps p { max-width: 48ch; font-size: 1rem; font-weight: 500; line-height: 1.45; }
 
 .campaign-grid { align-items: start; }
 .campaign-stages { margin-block-start: 2rem; }
@@ -152,7 +151,9 @@ body:has(.story-dialog[open]) { overflow: hidden; }
   .location-map { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); }
   .workplace-metrics, .agency-metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; }
   .employment-layout { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }
-  .employment-phase { grid-template-columns: minmax(8rem, 2fr) minmax(0, 3fr); }
+  .employment-photo img { aspect-ratio: 3 / 2; }
+  .employment-phases { grid-column: 1 / -1; }
+  .employment-phase { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }
   .inclusion-projects li { grid-template-columns: 8rem 1fr; }
   .story-dialog-grid { grid-template-columns: minmax(0, 4fr) minmax(0, 5fr); }
   .story-dialog-portrait img { width: 100%; max-height: min(65vh, 38rem); object-fit: contain; object-position: top left; }

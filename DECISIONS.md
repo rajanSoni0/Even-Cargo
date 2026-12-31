@@ -157,3 +157,7 @@ The user requested a popup with a dummy image and Previous/Next navigation for t
 ### D24 · Use editorial references as design principles
 
 The user supplied annual-report, documentary and social-impact website screenshots. Their useful common patterns are a clear reading path, documentary photography, strong typographic contrast and indexes that help readers move through long narratives. The Impact opening now uses a numbered section index, while the women's roster reads as a single editorial index with visible sequence numbers. A restrained serif distinguishes the story heading and modal name from the site's sans-serif data typography. These changes use Even Cargo's own copy, colors and assets, without reproducing reference layouts or visual assets.
+
+### D25 · Give the employment journey one alignment system
+
+At intermediate desktop widths, the previous layout squeezed the three phases into a narrow right column beside an oversized heading and photograph. The heading and image now share the opening row, and the three phases run across the full width below them. Each phase uses the same label and step columns, with the six PDF steps unchanged. On mobile, the same elements follow in reading order. This makes the process legible without adding decorative cards or new assets.
