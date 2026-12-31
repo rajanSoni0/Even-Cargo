@@ -132,4 +132,4 @@ The footer gives visitors contact details and onward links after the closing cal
 
 ### D18 · Interactive location map
 
-Native buttons overlay the local outline. One selected city drives the pin, city selector and live description. A temporary mouse preview clears on pointer exit. The city selector offers larger targets and text alternatives to map positions. Story names come from the existing roster. Offset pins keep nearby locations selectable, with lines indicating approximate positions.
+Native buttons overlay the local outline. One selected city drives the pin, city selector and live description. Only explicit activation changes the selection. Overlapping detail panels reserve space for the longest text at each viewport width. The city selector offers larger targets and text alternatives to map positions. Story names come from the existing roster. Offset pins keep nearby locations selectable, with lines indicating approximate positions.

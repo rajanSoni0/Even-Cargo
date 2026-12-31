@@ -43,23 +43,12 @@ function cityDetail(city) {
 
 export default function LocationMap() {
   const [selected, setSelected] = useState('Delhi')
-  const [preview, setPreview] = useState(null)
-  const active = preview ?? selected
 
   function controls(city) {
     return {
       type: 'button',
       'aria-pressed': selected === city,
-      'data-active': active === city,
-      onClick: () => {
-        setSelected(city)
-        setPreview(null)
-      },
-      onPointerEnter: event => {
-        if (event.pointerType === 'mouse') setPreview(city)
-      },
-      onPointerLeave: () => setPreview(null),
-      onKeyDown: () => setPreview(null),
+      onClick: () => setSelected(city),
     }
   }
 
@@ -69,7 +58,7 @@ export default function LocationMap() {
         <svg viewBox="0 0 612 696" aria-hidden="true">
           <image href={india} width="612" height="696" />
           {locations.map(({ name, point: [x, y], label: [cx, cy] }) => (
-            <g key={name} stroke={active === name ? 'var(--color-brand-orange)' : '#cde4fb'}>
+            <g key={name} stroke={selected === name ? 'var(--color-brand-orange)' : '#cde4fb'}>
               <line x1={x} y1={y} x2={cx} y2={cy} strokeWidth="2" />
               <circle cx={x} cy={y} r="4" fill="currentColor" />
             </g>
@@ -77,12 +66,11 @@ export default function LocationMap() {
         </svg>
         {locations.map(({ name, label: [x, y] }) => (
           <button key={name} {...controls(name)} aria-label={name}
-            className="city-pin" data-south={y > 430} style={{ left: `${x / 612 * 100}%`, top: `${y / 696 * 100}%` }}>
+            className="city-pin" style={{ left: `${x / 612 * 100}%`, top: `${y / 696 * 100}%` }}>
             <svg viewBox="0 0 24 32" aria-hidden="true">
               <path fill="currentColor" stroke="#17212b" d="M12 31C9 26 1 20 1 12a11 11 0 1 1 22 0c0 8-8 14-11 19Z" />
               <circle cx="12" cy="12" r="4" fill="#17212b" />
             </svg>
-            {active === name && <span aria-hidden="true">{name}</span>}
           </button>
         ))}
       </div>
@@ -98,8 +86,13 @@ export default function LocationMap() {
           </div>
         ))}
         <div className="city-detail" role="status" aria-atomic="true">
-          <strong>{active}</strong>
-          <p>{cityDetail(active)}</p>
+          {/* Stack the alternatives so the longest description reserves its space. */}
+          {locations.map(({ name }) => (
+            <div key={name} aria-hidden={selected !== name}>
+              <strong>{name}</strong>
+              <p>{cityDetail(name)}</p>
+            </div>
+          ))}
         </div>
         <p className="map-credit">
           Approximate locations · Adapted from <a href="https://mapsvg.com/maps/india">MapSVG</a> via @svg-maps/india · <a href="/licenses/india-cc-by-4.0.txt">CC BY 4.0</a>
