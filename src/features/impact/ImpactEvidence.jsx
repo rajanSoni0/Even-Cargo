@@ -80,7 +80,7 @@ function Agency() {
       <div className="page-container">
         <EditorialIntro id="beyond-income" label={label} title={title}><p>{intro}</p></EditorialIntro>
         <div className="agency-metrics">
-          <MetricList metrics={metrics.slice(0, 1)} className="agency-feature surface-ink" />
+          <MetricList metrics={metrics.slice(0, 1)} className="agency-feature" />
           <MetricList metrics={metrics.slice(1)} className="metric-rows agency-rows" />
         </div>
         <p className="evidence-conclusion">{conclusion}</p>

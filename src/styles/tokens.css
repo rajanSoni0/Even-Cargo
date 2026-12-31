@@ -1,12 +1,12 @@
 :root {
   --color-brand-orange: #f79f2d;
   --color-brand-blue: #3375cf;
-  --color-ink: #17212b;
-  --color-paper: #faf8f4;
+  --color-ink: #302d29;
+  --color-paper: #f6f2e9;
   --color-white: #fff;
-  --color-muted: #56616c;
-  --color-border: #e2ded7;
-  --color-link: #245aa3;
+  --color-muted: #635e55;
+  --color-border: #d8d1c4;
+  --color-link: #205b95;
 
   --font-primary: "DM Sans", system-ui, sans-serif;
   --text-display: clamp(2.5rem, 1.85rem + 3vw, 4.5rem);

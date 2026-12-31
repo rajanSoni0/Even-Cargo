@@ -609,7 +609,7 @@
   place-items: center;
   align-content: center;
   gap: var(--space-2);
-  background: #284b70;
+  background: #d9c9af;
   aspect-ratio: 3 / 4;
   font-size: var(--text-meta);
 }
@@ -643,3 +643,35 @@
   text-align: center;
   overflow-wrap: anywhere;
 }
+/* Editorial system shared across the impact narrative. */
+.impact-numbers .metric-value, .home-decade .metric-value { color: var(--color-ink); }
+.agency-metrics { display: block; }
+.agency-metrics .metric-list, .agency-metrics .metric-rows { display: contents; }
+.agency-metrics .metric { padding: 1.25rem 0; border-top: 1px solid var(--color-border); }
+.agency-metrics .metric-value, .agency-feature .metric-value { color: var(--color-link); font-size: clamp(3rem, 7vw, 5rem); }
+.employment-steps { position: relative; gap: 0; border-left: 1px solid var(--color-link); margin-left: 1rem; }
+.employment-steps > li { position: relative; border: 0; padding: 1.25rem 0 1.25rem 1.5rem; }
+.employment-steps > li::before { content: ''; position: absolute; width: 0.55rem; height: 0.55rem; border-radius: 50%; background: var(--color-brand-orange); left: -0.31rem; top: 1.65rem; }
+.employment-step-number { color: var(--color-link); }
+.campaign-distinction { max-width: 44ch; margin-top: 0.75rem; font-weight: 700; }
+.story-roster summary { display: flex; justify-content: space-between; width: 100%; gap: 1rem; padding: 0.9rem 0; cursor: pointer; list-style: none; }
+.story-roster summary::-webkit-details-marker { display: none; }
+.story-roster summary strong { text-decoration: underline; text-underline-offset: 0.25em; }
+.story-roster summary span::after { content: ' +'; color: var(--color-link); font-weight: 700; }
+.story-roster details[open] summary span::after { content: ' −'; }
+.story-source { font-size: 0.875rem; color: var(--color-muted); margin-bottom: 1rem; max-width: 38ch; }
+@media (width >= 768px) {
+  .employment-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-left: 0; border-top: 1px solid var(--color-link); margin: 3rem 0 0; }
+  .employment-steps > li { padding: 1.5rem 1.5rem 2rem 0; min-height: 10rem; border-right: 1px solid var(--editorial-rule); }
+  .employment-steps > li:nth-child(3n) { border-right: 0; }
+  .employment-steps > li:nth-child(n+4) { border-top: 1px solid var(--editorial-rule); }
+  .employment-steps > li::before { left: 0; top: -0.31rem; }
+  .employment-steps > li:nth-child(n+4)::before { top: -0.31rem; }
+}
+.location-map { background: #ede8dc; padding: clamp(1rem, 3vw, 2rem); }
+.location-map .city-pin { color: #e58d26; }
+.location-map .city-pin[aria-pressed="true"] { color: var(--color-link); }
+.location-map .city-options button { border-radius: 0; border-width: 0 0 1px; }
+.location-map .city-options button[aria-pressed="true"] { background: transparent; border-color: var(--color-link); color: var(--color-ink); }
+.location-map .map-credit { color: var(--color-muted); }
+.location-map .city-detail strong { color: var(--color-link); }

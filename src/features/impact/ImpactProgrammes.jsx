@@ -28,7 +28,7 @@ function CampaignReach({ editions }) {
 
   return (
     <figure className="campaign-reach" aria-labelledby="campaign-reach-title">
-      <figcaption><h3 id="campaign-reach-title">Women reached through mobilisation</h3></figcaption>
+      <figcaption><h3 id="campaign-reach-title">Mobilisation reach</h3><p className="campaign-distinction">Women reached through outreach and training. These figures do not count confirmed jobs.</p></figcaption>
       <ul className="campaign-reach-list" role="list">
         {editions.map(({ edition, reach, minimum, states }) => (
           <li key={edition}>

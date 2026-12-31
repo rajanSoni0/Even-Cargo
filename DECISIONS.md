@@ -134,6 +134,10 @@ The footer gives visitors contact details and onward links after the closing cal
 
 Native buttons overlay the local outline. One selected city drives the pin, city selector and live description. Only explicit activation changes the selection. Overlapping detail panels reserve space for the longest text at each viewport width. The city selector offers larger targets and text alternatives to map positions. Story names come from the existing roster. Pins point directly to approximate locations. Cuttack and Bhubaneswar sit half a button width to opposite sides to keep their touch targets separate.
 
-### D19 · Story preview
+### D19 · Story source boundary
 
-Keep the fictional sample in its own figure and data object so no invented experience is attributed to anyone on the book roster. One sample demonstrates the layout without repeating filler across eleven entries.
+The brief supplies eleven names and cities, but not the original portraits, narratives or quotations. An invented profile would misrepresent a real woman. The roster therefore reveals a short source note for each name and leaves the individual profiles unpublished until the coffee-table book material is provided.
+
+### D20 · Warm editorial direction
+
+The previous navy and blue section blocks dominated the documentary photographs and made the impact page read like a template. Warm ivory, stone, muted sage and charcoal now form a shared foundation across both routes. Even Cargo's orange and blue remain accents for actions and figures. Large photographs, typographic scale, thin rules and purposeful whitespace carry the visual hierarchy. The journey uses a connected timeline, while campaign reach is explicitly labelled separately from placements. This keeps the figures legible without adding decorative cards or runtime dependencies.

@@ -276,3 +276,10 @@
     outline-color: Highlight;
   }
 }
+
+/* Warm editorial footer */
+.site-footer { background: #e7e0d3; color: var(--color-ink); border-color: var(--color-border); }
+.site-footer h2, .site-footer [aria-hidden] { color: var(--color-link); }
+.site-footer p, .site-footer .footer-base small { color: var(--color-muted); }
+.site-footer .footer-base { border-color: var(--color-border); }
+.site-footer a:focus-visible { outline-color: var(--color-link); }

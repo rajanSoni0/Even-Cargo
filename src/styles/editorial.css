@@ -5,44 +5,34 @@
 
   .surface-ink,
   .surface-blue {
-    color: var(--color-white);
-    --editorial-label: var(--color-white);
-    --editorial-secondary: var(--color-white);
-    --editorial-link: var(--color-white);
-    --editorial-rule: rgb(255 255 255 / 28%);
-    --action-border: var(--color-white);
-    --action-ink: var(--color-white);
-    --action-hover: rgb(255 255 255 / 12%);
-    --action-pressed: var(--color-white);
-    --action-pressed-ink: var(--color-ink);
-    --primary-border: var(--color-brand-orange);
+    color: var(--color-ink);
+    --editorial-label: var(--color-link);
+    --editorial-secondary: var(--color-muted);
+    --editorial-link: var(--color-link);
+    --editorial-rule: var(--color-border);
+    --action-border: var(--color-ink);
+    --action-ink: var(--color-ink);
+    --primary-border: var(--color-ink);
   }
 
-  .surface-ink {
-    background-color: var(--color-ink);
-    --editorial-label: var(--color-brand-orange);
-    --editorial-secondary: #e2e7eb;
-  }
-
-  .surface-blue {
-    background-color: var(--color-brand-blue);
-  }
+  .surface-ink { background-color: #ebe5d9; }
+  .surface-blue { background-color: #e5e9e5; }
 
   .surface-orange {
     background-color: var(--color-brand-orange);
     --editorial-label: var(--color-ink);
     --editorial-secondary: var(--color-ink);
     --editorial-link: var(--color-ink);
-    --editorial-rule: rgb(23 33 43 / 33%);
+    --editorial-rule: rgb(48 45 41 / 33%);
     --primary-fill: var(--color-ink);
     --primary-ink: var(--color-white);
-    --action-hover: rgb(23 33 43 / 12%);
+    --action-hover: rgb(48 45 41 / 12%);
     --action-pressed: var(--color-white);
     --action-pressed-ink: var(--color-ink);
   }
 
   :is(.surface-ink, .surface-blue) :focus-visible {
-    outline-color: var(--color-white);
+    outline-color: var(--color-link);
   }
 
   .surface-orange :focus-visible {
