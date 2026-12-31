@@ -61,14 +61,14 @@ export default function LocationMap() {
           <button key={name} {...controls(name)} aria-label={name}
             className="city-pin" style={{ left: `${x / 612 * 100}%`, top: `${y / 696 * 100}%` }}>
             <svg viewBox="0 0 24 32" aria-hidden="true">
-              <path fill="currentColor" stroke="#17212b" d="M12 31C9 26 1 20 1 12a11 11 0 1 1 22 0c0 8-8 14-11 19Z" />
-              <circle cx="12" cy="12" r="4" fill="#17212b" />
+              <path fill="currentColor" stroke="#302d29" d="M12 31C9 26 1 20 1 12a11 11 0 1 1 22 0c0 8-8 14-11 19Z" />
+              <circle cx="12" cy="12" r="4" fill="#302d29" />
             </svg>
           </button>
         ))}
       </div>
       <figcaption>
-        <h3>Stories and research across India</h3>
+        <h3>Places named in the stories and research</h3>
         <p>Select a pin or city to explore the people and projects behind it.</p>
         {groups.map(({ title, target, locations: cities }) => (
           <div key={target}>
@@ -88,7 +88,7 @@ export default function LocationMap() {
           ))}
         </div>
         <p className="map-credit">
-          Approximate locations · Adapted from <a href="https://mapsvg.com/maps/india">MapSVG</a> via @svg-maps/india · <a href="/licenses/india-cc-by-4.0.txt">CC BY 4.0</a>
+          Approximate locations · Adapted from <a href="https://mapsvg.com/maps/india">MapSVG</a> via @svg-maps/india · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
         </p>
       </figcaption>
     </figure>

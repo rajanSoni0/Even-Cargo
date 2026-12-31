@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" role="img" aria-labelledby="title">
+  <title id="title">Portrait placeholder</title>
+  <rect width="640" height="800" fill="#ddd5c7"/>
+  <rect x="42" y="42" width="556" height="716" fill="none" stroke="#a59a89" stroke-width="2"/>
+  <path d="M42 104h74M524 104h74M42 696h74M524 696h74" stroke="#a59a89" stroke-width="2"/>
+  <circle cx="320" cy="346" r="75" fill="#c2b7a6"/>
+  <path d="M164 585c11-106 68-159 156-159s145 53 156 159" fill="#c2b7a6"/>
+  <path d="M178 636h284" stroke="#a59a89" stroke-width="2"/>
+  <text x="320" y="689" text-anchor="middle" fill="#514b43" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="4">PORTRAIT PENDING</text>
+</svg>
