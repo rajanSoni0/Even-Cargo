@@ -1,11 +1,11 @@
 import { Link } from 'react-router'
 import ClosingBand from '../../components/ui/ClosingBand.jsx'
-import EditorialIntro from '../../components/ui/EditorialIntro.jsx'
 import { impactHero, impactSections } from '../../content/impact.js'
 import { siteActions } from '../../content/site.js'
 import teamPhoto from '../../assets/photos/even-cargo-delivery-team.webp'
 import ImpactEvidence from './ImpactEvidence.jsx'
 import ImpactProgrammes from './ImpactProgrammes.jsx'
+import ImpactStories from './ImpactStories.jsx'
 import './impact.css'
 
 const impactLinks = [
@@ -45,36 +45,13 @@ function ImpactIntro() {
   )
 }
 
-function Stories() {
-  const { label, title, roster } = impactSections.stories
-
-  return (
-    <section className="editorial-section surface-ink" aria-labelledby="womens-stories">
-      <div className="page-container stories-grid grid gap-8 lg:grid-cols-[5fr_6fr] lg:gap-16">
-        <div>
-          <EditorialIntro id="womens-stories" label={label} title={title} />
-          <p className="editorial-note">The brief names these women and their cities. Their original portraits, narratives and quotations are needed to publish individual profiles.</p>
-        </div>
-        <div>
-          <h3 className="mb-4 font-bold">Women featured in the coffee-table book</h3>
-          <ul className="story-roster" aria-label="Women featured and their cities" role="list">
-            {roster.map(({ name, city }) => (
-              <li key={name}><details><summary><strong>{name}</strong><span>{city}</span></summary><p className="story-source">Featured in Even Cargo’s coffee-table book. The original profile material has not been supplied.</p></details></li>
-            ))}
-          </ul>
-        </div>
-      </div>
-    </section>
-  )
-}
-
 export default function ImpactPage() {
   return (
     <>
       <ImpactIntro />
       <ImpactEvidence />
       <ImpactProgrammes />
-      <Stories />
+      <ImpactStories />
       <ClosingBand id="impact-closing" {...impactSections.closing} actions={[siteActions.partner, siteActions.explore]} tone="orange" />
     </>
   )

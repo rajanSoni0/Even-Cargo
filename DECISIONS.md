@@ -149,3 +149,7 @@ Tailwind 4 was installed but only a few utilities appeared in the components. Th
 ### D22 · Recompose the Impact narrative
 
 The earlier Impact route followed the right content order but read as separate sections with similar treatments. A rider team photograph now anchors the opening, followed by a compact reading guide and a report-style evidence sequence. The three Beyond Income measures share one list and the same type treatment. The six PDF employment steps are grouped into mobilisation, capability building and employment, with their original wording and order intact. A single Impact stylesheet defines the page rhythm and responsive layouts. The contextual map remains clearly distinct from the 18-city employment total because the PDF does not supply the full city roster. The women's list remains an accessible source index until the original book materials are available. This avoids attributing invented stories to real people.
+
+### D23 · Story viewer preview
+
+The user requested a popup with a dummy image and Previous/Next navigation for the eleven women. A native modal dialog provides focus management, Escape closing and keyboard operation without another dependency. Each roster button opens the selected woman; the controls move through the supplied order and stop at the ends. A local SVG explicitly says that the portrait is pending. The viewer shows only the verified name and city, with a clear note that her narrative and quotation await the original coffee-table book. This makes the interaction reviewable without fabricating personal details.
