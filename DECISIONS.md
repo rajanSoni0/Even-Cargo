@@ -125,3 +125,7 @@ The PDF gives a total of 18 employment cities without naming them. The approved 
 ### D16 · Keep published artwork in its original groups
 
 Use the published sheets intact for private review. The original labels avoid implying a government endorsement or guessing which funding or knowledge organisations belong in a different group. The public presence map opens on demand with a text list. Keeping it separate preserves the meaning of the employment statistic and story locations.
+
+### D17 · Shared footer
+
+The footer gives visitors contact details and onward links after the closing calls to action. Both routes share the published address, email and social destinations from the [Even Cargo homepage](https://evencargo.in/). Text labels keep the destinations explicit without an icon dependency. YouTube opens the supplied film. The return link focuses the header for keyboard users.
