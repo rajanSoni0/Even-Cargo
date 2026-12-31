@@ -448,16 +448,27 @@
 
 .city-pin {
   position: absolute;
-  transform: translate(-50%, -50%);
+  --size: clamp(24px, 8.5%, 36px);
+  width: var(--size);
+  border-radius: 50%;
+  aspect-ratio: 1;
+  transform: translate(-50%, -100%);
   display: grid;
-  place-items: center;
-  width: clamp(36px, 6vw, 44px);
-  height: clamp(36px, 6vw, 44px);
+  place-items: end center;
   color: #e7f3ff;
 }
 
 .city-pin svg {
-  width: 54%;
+  width: 68%;
+}
+
+/* Separate the two neighbouring Odisha targets at every map scale. */
+.city-pin[aria-label="Cuttack"] {
+  transform: translate(0, -100%);
+}
+
+.city-pin[aria-label="Bhubaneswar"] {
+  transform: translate(-100%, -100%);
 }
 
 .city-pin[aria-pressed="true"] {

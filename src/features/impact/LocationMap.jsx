@@ -3,28 +3,27 @@ import { impactSections } from '../../content/impact.js'
 import { Link } from 'react-router'
 import india from '../../assets/maps/india.svg'
 
-// Approximate points in the outline's 612 × 696 viewBox. Offset the
-// pins so nearby cities remain distinct on small screens.
+// Approximate city points in the outline’s 612 × 696 viewBox.
 const groups = [
   {
     title: "Women’s stories",
     target: '#womens-stories',
     locations: [
-      { name: 'Ludhiana', point: [153, 158], label: [127, 112] },
-      { name: 'Delhi', point: [185, 211], label: [242, 163] },
-      { name: 'Udaipur', point: [111, 299], label: [65, 259] },
-      { name: 'Indore', point: [154, 342], label: [175, 273] },
-      { name: 'Nagpur', point: [222, 382], label: [260, 372] },
-      { name: 'Beed', point: [154, 432], label: [123, 473] },
-      { name: 'Cuttack', point: [359, 398], label: [415, 350] },
+      { name: 'Ludhiana', point: [153, 158] },
+      { name: 'Delhi', point: [185, 211] },
+      { name: 'Udaipur', point: [111, 299] },
+      { name: 'Indore', point: [154, 342] },
+      { name: 'Nagpur', point: [222, 382] },
+      { name: 'Beed', point: [154, 432] },
+      { name: 'Cuttack', point: [359, 398] },
     ],
   },
   {
     title: 'GIZ India research',
     target: '#giz-india',
     locations: [
-      { name: 'Surat', point: [96, 381], label: [54, 375] },
-      { name: 'Bhubaneswar', point: [357, 404], label: [384, 462] },
+      { name: 'Surat', point: [96, 381] },
+      { name: 'Bhubaneswar', point: [357, 404] },
     ],
   },
 ]
@@ -57,14 +56,8 @@ export default function LocationMap() {
       <div className="map-stage" role="group" aria-label="City pins">
         <svg viewBox="0 0 612 696" aria-hidden="true">
           <image href={india} width="612" height="696" />
-          {locations.map(({ name, point: [x, y], label: [cx, cy] }) => (
-            <g key={name} stroke={selected === name ? 'var(--color-brand-orange)' : '#cde4fb'}>
-              <line x1={x} y1={y} x2={cx} y2={cy} strokeWidth="2" />
-              <circle cx={x} cy={y} r="4" fill="currentColor" />
-            </g>
-          ))}
         </svg>
-        {locations.map(({ name, label: [x, y] }) => (
+        {locations.map(({ name, point: [x, y] }) => (
           <button key={name} {...controls(name)} aria-label={name}
             className="city-pin" style={{ left: `${x / 612 * 100}%`, top: `${y / 696 * 100}%` }}>
             <svg viewBox="0 0 24 32" aria-hidden="true">
