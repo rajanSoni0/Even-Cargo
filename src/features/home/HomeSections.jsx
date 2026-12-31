@@ -21,6 +21,7 @@ function Decade() {
             <p className="editorial-lead">{lead}</p>
             <div className="editorial-copy">
               {paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+              <ActionLink variant="text" href={siteActions.video.href}>{siteActions.video.label}</ActionLink>
             </div>
           </div>
         </div>

@@ -64,3 +64,5 @@ The map uses the [MapSVG India outline](https://mapsvg.com/maps/india) from [@sv
 ### Official site artwork for private review
 
 The [published homepage](https://evencargo.in/) supplies four unchanged PNGs with fourteen marks. See [Business](https://evencargo.in/static/media/business.e0e5cc144dc8ba2707af.png), [Funding](https://evencargo.in/static/media/funding.b23a33af4ae0575abcf8.png), [Knowledge](https://evencargo.in/static/media/knowledge.963a6a8451273ebcc4e8.png) and [Resource](https://evencargo.in/static/media/resoure.816255d4f48045df5435.png). The [presence map](https://evencargo.in/static/media/map.f96d341ff6cebd56493f.png) names ten cities. Expand the presence summary under the Impact figures to read the full transcription. The separate story and research map uses the assignment as its source. Public availability does not establish reuse permission.
+
+The homepage decade section links to the [supplied YouTube video](https://www.youtube.com/watch?v=8uCqWU-ZTyU). Its ID matches the player on Even Cargo’s homepage. The link loads no third-party player on page load. No profiles or statistics were inferred from the video.
