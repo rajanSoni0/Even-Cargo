@@ -56,7 +56,7 @@ function Campaign() {
 
   return (
     <section className="editorial-section" aria-labelledby="mahila-rozgar-maah">
-      <div className="page-container campaign-grid">
+      <div className="page-container campaign-grid grid gap-8 lg:grid-cols-[5fr_6fr] lg:gap-16">
         <div>
           <EditorialIntro id="mahila-rozgar-maah" title={title} lead={lead}>
             <p>{intro}</p>

@@ -2,12 +2,6 @@
   padding-block: var(--space-intro) clamp(1.5rem, 4vw, 3rem);
 }
 
-.impact-intro-grid {
-  display: grid;
-  align-items: end;
-  gap: clamp(1.25rem, 4.5vw, 4.5rem);
-}
-
 .impact-intro-copy {
   max-inline-size: var(--container-reading);
 }
@@ -60,17 +54,8 @@
   text-decoration: underline;
 }
 
-.impact-numbers-grid,
-.impact-mobility-grid,
-.campaign-grid,
-.stories-grid {
-  display: grid;
-  gap: clamp(2rem, 5vw, 5rem);
-}
-
 .impact-numbers-grid {
   margin-block-start: clamp(1.75rem, 4vw, 3.5rem);
-  align-items: end;
 }
 
 .impact-numbers-metrics {
@@ -375,21 +360,10 @@
 }
 
 @media (width >= 1024px) {
-  .impact-intro-grid,
-  .impact-numbers-grid {
-    grid-template-columns: minmax(0, 7fr) minmax(0, 4fr);
-  }
-
   .impact-footprint {
     padding: var(--space-6) 0 var(--space-2) var(--space-8);
     border-block-start: 0;
     border-inline-start: 1px solid var(--editorial-rule);
-  }
-
-  .impact-mobility-grid,
-  .campaign-grid,
-  .stories-grid {
-    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
   }
 
   .impact-mobility-grid {

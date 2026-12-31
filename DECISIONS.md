@@ -141,3 +141,7 @@ The brief supplies eleven names and cities, but not the original portraits, narr
 ### D20 · Warm editorial direction
 
 The previous navy and blue section blocks dominated the documentary photographs and made the impact page read like a template. Warm ivory, stone, muted sage and charcoal now form a shared foundation across both routes. Even Cargo's orange and blue remain accents for actions and figures. Large photographs, typographic scale, thin rules and purposeful whitespace carry the visual hierarchy. The journey uses a connected timeline, while campaign reach is explicitly labelled separately from placements. This keeps the figures legible without adding decorative cards or runtime dependencies.
+
+### D21 · Use Tailwind for structural layout
+
+Tailwind 4 was installed but only a few utilities appeared in the components. The hero and the main two-column compositions now declare their responsive grids, alignment and gaps in JSX. The shared metric list also uses utilities. Tailwind's theme aliases point to the existing editorial color tokens, while the remaining CSS handles distinctive typography, map geometry and component details. This makes the responsive structure visible where each section is rendered and reduces duplicate layout CSS without changing the design.

@@ -10,8 +10,8 @@ export default function HomeHero() {
   const { explore, partner } = siteActions
 
   return (
-    <section className="home-hero page-container grid" aria-labelledby="home-heading">
-      <div className="home-hero-copy min-w-0">
+    <section className="home-hero page-container grid items-center gap-8 py-12 lg:grid-cols-12 lg:gap-6 lg:py-24" aria-labelledby="home-heading">
+      <div className="home-hero-copy min-w-0 lg:col-span-5">
         <h1 className="home-hero-heading" id="home-heading">
           <span>{headline[0]}</span>{' '}
           <span>{headline[1]}</span>
@@ -20,13 +20,13 @@ export default function HomeHero() {
         <div className="home-hero-body">
           {paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
         </div>
-        <div className="home-hero-actions flex flex-wrap">
+        <div className="home-hero-actions mt-8 flex flex-wrap gap-3">
           <ActionLink to={explore.to}>{explore.label}</ActionLink>
           <ActionLink href={partner.href} variant="secondary">{partner.label}</ActionLink>
         </div>
       </div>
 
-      <figure className="home-hero-figure min-w-0">
+      <figure className="home-hero-figure min-w-0 lg:col-span-7">
         <div className="home-hero-image">
           <img
             src={heroPhoto}

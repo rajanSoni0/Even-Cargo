@@ -2,6 +2,15 @@
 @import "./tokens.css";
 @import "./editorial.css";
 
+@theme inline {
+  --color-ec-paper: var(--color-paper);
+  --color-ec-ink: var(--color-ink);
+  --color-ec-orange: var(--color-brand-orange);
+  --color-ec-blue: var(--color-brand-blue);
+  --color-ec-muted: var(--color-muted);
+  --color-ec-border: var(--color-border);
+}
+
 @font-face {
   font-family: "DM Sans";
   font-style: normal;

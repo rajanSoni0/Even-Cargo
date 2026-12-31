@@ -15,7 +15,7 @@ function Decade() {
   return (
     <section className="editorial-section home-decade surface-ink" aria-labelledby="ten-years">
       <div className="page-container">
-        <div className="home-decade-intro">
+        <div className="home-decade-intro grid gap-8 lg:grid-cols-[5fr_6fr] lg:gap-16">
           <EditorialIntro id="ten-years" title={title} />
           <div>
             <p className="editorial-lead">{lead}</p>
@@ -25,7 +25,7 @@ function Decade() {
             </div>
           </div>
         </div>
-        <div className="home-decade-evidence">
+        <div className="home-decade-evidence grid items-center gap-8 lg:grid-cols-[5fr_6fr] lg:gap-16">
           <MetricList metrics={metrics} className="home-decade-metrics" />
           <figure className="editorial-photo">
             <img src={teamPhoto} width="640" height="331" loading="lazy" decoding="async" alt="Even Cargo team members with scooters lined up in front of a mural." />
@@ -42,7 +42,7 @@ function Journey() {
 
   return (
     <section className="editorial-section" aria-labelledby="our-journey">
-      <div className="page-container home-journey-grid">
+      <div className="page-container home-journey-grid grid gap-8 lg:grid-cols-[6fr_5fr] lg:gap-16">
         <EditorialIntro id="our-journey" label={title} title={lead} />
         <ol className="home-timeline" role="list">
           {eras.map((era) => (
@@ -113,7 +113,7 @@ function NextChapter() {
 
   return (
     <section className="editorial-section home-chapter surface-orange" aria-labelledby="our-next-chapter">
-      <div className="page-container home-chapter-grid">
+      <div className="page-container home-chapter-grid grid items-end gap-8 lg:grid-cols-[6fr_5fr] lg:gap-16">
         <EditorialIntro id="our-next-chapter" label={label} title={title} />
         <div>
           <div className="editorial-copy">
@@ -131,7 +131,7 @@ function Partners() {
 
   return (
     <section className="editorial-section" aria-labelledby="our-partners">
-      <div className="page-container home-partners-grid">
+      <div className="page-container home-partners-grid grid gap-8 lg:grid-cols-[6fr_5fr] lg:gap-16">
         <div>
           <EditorialIntro id="our-partners" label={label} title={title} />
           <h3 className="mt-6 font-bold">Our work</h3>

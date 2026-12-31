@@ -126,11 +126,6 @@
     overflow-wrap: break-word;
   }
 
-  .metric-list {
-    display: grid;
-    gap: var(--space-6);
-  }
-
   .metric {
     min-inline-size: 0;
   }

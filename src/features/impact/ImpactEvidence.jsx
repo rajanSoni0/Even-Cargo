@@ -12,7 +12,7 @@ function ImpactNumbers() {
     <section className="editorial-section impact-numbers surface-ink" aria-labelledby="by-the-numbers">
       <div className="page-container">
         <EditorialIntro id="by-the-numbers" title={title} />
-        <div className="impact-numbers-grid">
+        <div className="impact-numbers-grid grid items-end gap-8 lg:grid-cols-[7fr_4fr] lg:gap-16">
           <MetricList metrics={metrics.slice(0, 3)} className="impact-numbers-metrics" />
           <div className="impact-footprint">
             <MetricList metrics={metrics.slice(3)} />
@@ -41,7 +41,7 @@ function Mobility() {
 
   return (
     <section className="editorial-section" aria-labelledby="mobility">
-      <div className="page-container impact-mobility-grid">
+      <div className="page-container impact-mobility-grid grid gap-8 lg:grid-cols-[5fr_6fr] lg:gap-16">
         <div>
           <EditorialIntro id="mobility" label={label} title={title}><p>{intro}</p></EditorialIntro>
           <figure className="editorial-photo impact-mobility-photo">

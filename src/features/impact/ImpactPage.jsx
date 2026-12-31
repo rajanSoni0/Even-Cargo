@@ -19,7 +19,7 @@ function ImpactIntro() {
 
   return (
     <section className="impact-intro page-container" aria-labelledby="impact-heading">
-      <div className="impact-intro-grid">
+      <div className="impact-intro-grid grid items-end gap-8 lg:grid-cols-[7fr_4fr] lg:gap-16">
         <div>
           <p className="editorial-label">Our Impact</p>
           <h1 id="impact-heading"><span>{headline[0]}</span>{' '}<span>{headline[1]}</span></h1>
@@ -45,7 +45,7 @@ function Stories() {
 
   return (
     <section className="editorial-section surface-ink" aria-labelledby="womens-stories">
-      <div className="page-container stories-grid">
+      <div className="page-container stories-grid grid gap-8 lg:grid-cols-[5fr_6fr] lg:gap-16">
         <div>
           <EditorialIntro id="womens-stories" label={label} title={title} />
           <p className="editorial-note">The brief names these women and their cities. Their original portraits, narratives and quotations are needed to publish individual profiles.</p>

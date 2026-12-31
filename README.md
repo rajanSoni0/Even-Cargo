@@ -23,7 +23,7 @@ Open the URL printed by Vite. `/` loads the Homepage and `/impact` loads Our Imp
 | `src/components/layout/` | Shared header, footer and navigation. `RootLayout` updates titles, manages route focus and scrolls to the requested heading for fragment links, including `/#what-we-do` from Impact. |
 | `src/components/ui/` | Shared CTA styles, section introductions, semantic metric lists and closing sections. |
 | `src/features/` and `src/content/` | Route-specific editorial layouts and static modules for the copy, metric labels, dates, rosters and link destinations. Campaign bars use CSS and the four supplied reach figures. |
-| `src/styles/` | Tailwind 4 via `@tailwindcss/vite`, shared color and type tokens, layout styles, focus states and reduced-motion-aware CTA transitions. |
+| `src/styles/` | Tailwind 4 via `@tailwindcss/vite`, theme aliases for editorial colors, shared type tokens, detailed component styles, focus states and reduced-motion-aware CTA transitions. Responsive grids and spacing for the main sections use Tailwind utilities in JSX. |
 | `src/assets/` and `public/` | Local documentary photos, cropped brand pin, DM Sans font, favicon and license notice. |
 
 ## Preview assets and destinations
