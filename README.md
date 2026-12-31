@@ -45,3 +45,14 @@ Confirm image and mark reuse permissions, subject clearance and the official mas
 
 - ESLint and the Vite production build pass. The app uses the existing frontend dependencies.
 - Chrome checks covered both routes from 320px through 1,920px, including 200% text at 390px, keyboard links and focus, reduced motion, active navigation, direct routes and fragments, and browser Back. See [REQUIREMENTS.md](./REQUIREMENTS.md) for the PDF comparison and remaining source dependencies.
+
+## Interview walkthrough
+
+1. **Trace a request.** Open `/impact/` directly. Follow `main.jsx` into `App.jsx`. The shared layout stays mounted while the outlet renders the selected page. Point to the tab title and the two current links. Explain how a trailing slash exposed a mismatch between routing and navigation, and how `useCurrentPage` resolves it.
+2. **Demonstrate keyboard access.** Reload, press Tab and Enter to skip navigation. Activate Explore Our Work on Impact. Show that the URL changes to `/#what-we-do` and focus lands on the heading. React has to render the homepage before the layout can focus that target.
+3. **Explain loading priorities.** In the Network panel, reload with caching disabled and filter for WOFF2. Show one font request initiated by the HTML preload. Compare the responsive, high-priority homepage hero with the lazy-loaded photos below it. On a cold homepage visit, verify one scooter image request initiated by the preload and no ImpactPage chunk. Navigate to Our Impact to see its chunk load. Reload there and confirm the homepage scooter photo is absent.
+4. **Explain data integrity.** Distinguish 10,000+ women employed from 10,821 women placed and 10,000 women reached in the fourth campaign edition. Show where approved story materials and city data will replace the preview notices.
+
+## Cloudflare Pages handoff
+
+After release approval, use the repository root, Node 24, build command `npm run build` and output directory `dist`. Keep the default Pages single-page application fallback by leaving out a top-level `404.html`. On a private staging deployment, reload `/impact/` and `/#what-we-do` directly and verify the rendered content and focus before release. Local Vite preview only verifies the local build.

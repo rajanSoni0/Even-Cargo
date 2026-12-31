@@ -117,3 +117,13 @@ All seven placements and labels come from the PDF. The preview uses the internal
 | Review and deployment | Verify responsive layouts, keyboard navigation and the production build. Obtain release approvals before deploying. | Private review ready. Public deployment awaits approvals. |
 
 The current approval milestone is final review of both rendered pages and the remaining release dependencies.
+
+### Private review regression checks
+
+Production preview in Chromium passed direct loads of `/`, `/impact` and `/impact/` at 320, 390, 768 and 1440 CSS pixels. Checks covered page titles, current links in both navigation areas, horizontal overflow, presence of image alt attributes and a single DM Sans request initiated by HTML. At 1440px with reduced motion enabled, keyboard skip, Explore destination focus, Back and Home focus passed. These checks leave the release dependencies above open.
+
+### Homepage performance follow-up
+
+Three mobile Lighthouse 13.9.1 runs per build on the local production preview measured a median Largest Contentful Paint of 2.3 s before and 1.9 s after the change. Median performance moved from 84 to 85, below the 90 goal. Median blocking time remained high at 580 ms, down from 600 ms. CPU warnings affected five of six runs. Accessibility, best practices and SEO stayed at 100. The initial JavaScript bundle fell from 282,447 to 271,690 bytes before compression.
+
+Chromium requested one responsive hero candidate at 390, 768 and 1440 CSS pixels. Direct Impact visits skipped the homepage photo. Cold fragment focus, navigation, keyboard and history checks passed.

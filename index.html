@@ -5,6 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#FAF8F4" />
     <meta name="description" content="Even Cargo creates dignified employment opportunities for women in India's logistics and delivery ecosystem." />
+    <link rel="preload" href="/src/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <!-- Keep the responsive candidates and sizes in sync with HomeHero. -->
+    <template id="home-photo">
+      <link rel="preload" as="image" fetchpriority="high"
+        imagesrcset="/src/assets/photos/even-cargo-scooter-800.webp 800w, /src/assets/photos/even-cargo-scooter-1440.webp 1440w"
+        imagesizes="(min-width: 1440px) 737px, (min-width: 1024px) 56vw, (min-width: 768px) calc(100vw - 64px), (min-width: 480px) calc(100vw - 48px), calc(100vw - 32px)" />
+    </template>
+    <script>
+      if (location.pathname === '/') {
+        document.head.append(document.getElementById('home-photo').content)
+      }
+    </script>
     <link rel="icon" href="/favicon.png" type="image/png" />
     <title>Even Cargo</title>
   </head>
