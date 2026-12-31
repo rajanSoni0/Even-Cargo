@@ -221,7 +221,7 @@ The review wireframes can use labelled slots while we wait for cleared hero and 
 
 ### Private review update for H7 and I2
 
-H7 pairs project links under Our work with the partner categories. I2 keeps employment figures together above a separate map of story and research locations. The numbered key sits alongside the map on wider screens and follows it on mobile. Both groups link to their source sections.
+H7 pairs project links under Our work with the partner categories. I2 keeps employment figures together above a separate map of story and research locations. The interactive city selector sits alongside the map on wider screens and follows it on mobile. Both groups link to their source sections.
 
 ### Published artwork in private review
 

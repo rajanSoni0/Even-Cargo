@@ -129,3 +129,7 @@ Use the published sheets intact for private review. The original labels avoid im
 ### D17 · Shared footer
 
 The footer gives visitors contact details and onward links after the closing calls to action. Both routes share the published address, email and social destinations from the [Even Cargo homepage](https://evencargo.in/). Text labels keep the destinations explicit without an icon dependency. YouTube opens the supplied film. The return link focuses the header for keyboard users.
+
+### D18 · Interactive location map
+
+Native buttons overlay the local outline. One selected city drives the pin, city selector and live description. A temporary mouse preview clears on pointer exit. The city selector offers larger targets and text alternatives to map positions. Story names come from the existing roster. Offset pins keep nearby locations selectable, with lines indicating approximate positions.

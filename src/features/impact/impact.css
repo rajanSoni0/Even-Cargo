@@ -426,15 +426,70 @@
   border-top: 1px solid var(--editorial-rule);
 }
 
-.location-map svg {
-  width: min(100%, 31rem);
+.map-stage {
+  position: relative;
+  width: min(100%, 34rem);
   margin-inline: auto;
+}
+
+.map-stage > svg {
+  width: 100%;
+}
+
+.location-map button {
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.location-map button:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 2px;
+}
+
+.city-pin {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  width: clamp(36px, 6vw, 44px);
+  height: clamp(36px, 6vw, 44px);
+  color: #e7f3ff;
+}
+
+.city-pin svg {
+  width: 54%;
+}
+
+.city-pin[data-active="true"] {
+  color: var(--color-brand-orange);
+  z-index: 1;
+}
+
+.city-pin[data-active="true"] svg {
+  width: 70%;
+}
+
+.city-pin span {
+  position: absolute;
+  bottom: 100%;
+  pointer-events: none;
+  padding: 0.2rem 0.65rem;
+  color: var(--color-ink);
+  background: var(--color-brand-orange);
+  border-radius: 0.25rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.city-pin[data-south="true"] span {
+  top: 100%;
+  bottom: auto;
 }
 
 .location-map figcaption {
   display: grid;
-  gap: var(--space-4);
-  max-width: 48ch;
+  gap: 1rem;
+  max-width: 52ch;
 }
 
 .location-map h3 {
@@ -453,16 +508,44 @@
   font-weight: 700;
 }
 
-.location-map ol {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
-  gap: var(--space-1);
-  list-style: decimal inside;
+.city-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
 }
 
-.location-map li::marker {
-  color: var(--color-brand-orange);
+.city-options button {
+  min-height: 44px;
+  padding: 0.35rem 0.9rem;
+  border: 1px solid #7690a9;
+  border-radius: 2rem;
+  font-size: 1rem;
+}
+
+.city-options button[data-active="true"] {
+  background: var(--color-brand-orange);
+  border-color: transparent;
+  color: var(--color-ink);
+}
+
+.city-options button[aria-pressed="true"] {
   font-weight: 700;
+}
+
+.city-detail {
+  padding-inline-start: 1rem;
+  border-inline-start: 3px solid var(--color-brand-orange);
+  min-height: 7.5em;
+}
+
+.city-detail strong {
+  color: var(--color-brand-orange);
+  font-size: 1.25rem;
+}
+
+.map-credit {
+  color: #c4cfd9;
+  font-size: 0.8125rem;
 }
 
 @media (min-width: 768px) {

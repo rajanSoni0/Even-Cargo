@@ -59,7 +59,7 @@ After release approval, use the repository root, Node 24, build command `npm run
 
 ### Places and projects
 
-The map uses the [MapSVG India outline](https://mapsvg.com/maps/india) from [@svg-maps/india 2.0.0](https://www.npmjs.com/package/@svg-maps/india/v/2.0.0), recoloured with approximate numbered positions and a text key. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Verify the outline and employment data with Even Cargo before release. The assignment supplies the city names in Impact sections 8 and 9. Shared project data in `src/content/projects.js` links the homepage to the corresponding research descriptions.
+The map uses the [MapSVG India outline](https://mapsvg.com/maps/india) from [@svg-maps/india 2.0.0](https://www.npmjs.com/package/@svg-maps/india/v/2.0.0), recoloured with interactive pins at approximate positions and a city selector. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Verify the outline and employment data with Even Cargo before release. The assignment supplies the city names in Impact sections 8 and 9. Shared project data in `src/content/projects.js` links the homepage to the corresponding research descriptions.
 
 ### Official site artwork for private review
 
@@ -68,3 +68,5 @@ The [published homepage](https://evencargo.in/) supplies four unchanged PNGs wit
 The homepage decade section links to the [supplied YouTube video](https://www.youtube.com/watch?v=8uCqWU-ZTyU). Its ID matches the player on Even Cargo’s homepage. The link loads no third-party player on page load. No profiles or statistics were inferred from the video.
 
 The shared footer includes quick links, the organisation’s published address and email, social links and a keyboard-accessible return to the header. Contact and social data live in `src/content/site.js`.
+
+On Our Impact, hover to preview a location. Click, tap or activate a city with Enter or Space to keep it selected. The seven story cities and two GIZ study locations are separate from the 18 employment cities, whose full list awaits confirmation.
