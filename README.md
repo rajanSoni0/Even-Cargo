@@ -7,13 +7,13 @@ An internship assignment preview of Even Cargo’s Homepage and Our Impact page.
 Use Node.js 22.18+ on the Node 22 LTS line or Node 24 LTS with npm. From the project root on Windows:
 
 ```powershell
-npm.cmd ci
+npm.cmd ci --include=dev
 npm.cmd run dev
 npm.cmd run lint
 npm.cmd run build
 ```
 
-Open the URL printed by Vite. `/` loads the Homepage and `/impact` loads Our Impact. `npm.cmd run preview` serves the production build locally. Cloudflare Pages remains the proposed host, with `npm run build` as the build command and `dist` as the output directory. The site is ready for private review before any public deployment.
+Open the URL printed by Vite. `/` loads the Homepage and `/impact` loads Our Impact. `npm.cmd run preview` serves the production build locally. Cloudflare Pages serves the `main` deployment; the current `design/editorial-direction` branch has not been merged into `main`. The build command is `npm run build` and the output directory is `dist`.
 
 ## How it is organised
 
@@ -48,14 +48,11 @@ Confirm image and mark reuse permissions, subject clearance and the official mas
 
 ## Interview walkthrough
 
-1. **Trace a request.** Open `/impact/` directly. Follow `main.jsx` into `App.jsx`. The shared layout stays mounted while the outlet renders the selected page. Point to the tab title and the two current links. Explain how a trailing slash exposed a mismatch between routing and navigation, and how `useCurrentPage` resolves it.
-2. **Demonstrate keyboard access.** Reload, press Tab and Enter to skip navigation. Activate Explore Our Work on Impact. Show that the URL changes to `/#what-we-do` and focus lands on the heading. React has to render the homepage before the layout can focus that target.
-3. **Explain loading priorities.** In the Network panel, reload with caching disabled and filter for WOFF2. Show one font request initiated by the HTML preload. Compare the responsive, high-priority homepage hero with the lazy-loaded photos below it. On a cold homepage visit, verify one scooter image request initiated by the preload and no ImpactPage chunk. Navigate to Our Impact to see its chunk load. Reload there and confirm the homepage scooter photo is absent.
-4. **Explain data integrity.** Distinguish 10,000+ women employed from 10,821 women placed and 10,000 women reached in the fourth campaign edition. Show where approved story materials and city data will replace the preview notices.
+Use [INTERVIEW_PREP.md](./INTERVIEW_PREP.md) for a short introduction, a five-minute demo route, code pointers, likely questions and source-data limitations.
 
 ## Cloudflare Pages handoff
 
-After release approval, use the repository root, Node 24, build command `npm run build` and output directory `dist`. Keep the default Pages single-page application fallback by leaving out a top-level `404.html`. On a private staging deployment, reload `/impact/` and `/#what-we-do` directly and verify the rendered content and focus before release. Local Vite preview only verifies the local build.
+When updating the existing Pages deployment, use the repository root, Node 24, build command `npm run build` and output directory `dist`. Keep the default Pages single-page application fallback by leaving out a top-level `404.html`. After publishing the review branch, reload `/impact/` and `/#what-we-do` directly and verify the rendered content and focus. Local Vite preview only verifies the local build.
 
 ### Places and projects
 
