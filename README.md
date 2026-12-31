@@ -1,6 +1,6 @@
 # Even Cargo redesign
 
-An internship assignment preview of Even Cargo’s Homepage and Our Impact page. The two routes cover all 18 assignment sections, with explicit notices where the source assets or city-level data are still pending. [Requirements and release dependencies](./REQUIREMENTS.md)
+An internship assignment preview of Even Cargo’s Homepage and Our Impact page. The two routes cover all 18 sections in the [assignment PDF](./Software%20Developer%20Assignment.pdf), with explicit notices where source assets or city-level data are still pending.
 
 ## Local development
 
@@ -44,11 +44,19 @@ Confirm image and mark reuse permissions, subject clearance and the official mas
 ## Complete preview verification
 
 - ESLint and the Vite production build pass. The app uses the existing frontend dependencies.
-- Chrome checks covered both routes from 320px through 1,920px, including 200% text at 390px, keyboard links and focus, reduced motion, active navigation, direct routes and fragments, and browser Back. See [REQUIREMENTS.md](./REQUIREMENTS.md) for the PDF comparison and remaining source dependencies.
+- Chrome checks covered both routes from 320px through 1,920px, including 200% text at 390px, keyboard links and focus, reduced motion, active navigation, direct routes and fragments, and browser Back. The source dependencies are listed below.
 
 ## Interview walkthrough
 
-Use [INTERVIEW_PREP.md](./INTERVIEW_PREP.md) for a short introduction, a five-minute demo route, code pointers, likely questions and source-data limitations.
+**One-minute introduction:** “I built a responsive two-page Even Cargo site with React, Vite, React Router and Tailwind CSS. The homepage explains the mission; the Impact page turns verified figures and the employment process into an editorial narrative. I kept employed, placed and reached in their own contexts. The map and story viewer support keyboard use. Where the assignment lacked city-level data or original stories, I labelled the gap rather than inventing content.”
+
+**Five-minute demo:** Start at `/` and show the hero, impact strip and three workstreams. Open `/impact` and explain the four headline figures. Select a contextual map city and clarify that the PDF does not name all 18 employment cities. Follow the six employment steps through Mobilise, Build capability and Employment. Compare the four Mahila Rozgar Maah editions, then open a woman's story preview, use Next and Previous, and close it with Escape. End at phone width to show the reading order and visible navigation.
+
+**Code to explain:** `src/main.jsx` starts React, `src/App.jsx` declares the routes, `src/components/layout/RootLayout.jsx` handles the shared shell and fragment focus, `src/content/` holds assignment copy and figures, and `src/features/` holds the two page layouts. `src/features/impact/LocationMap.jsx` uses one selected city for pins and the accessible text selector. `src/features/impact/ImpactStories.jsx` uses a native dialog and returns focus to the name that opened it. Tailwind provides responsive layout utilities; CSS variables and feature styles provide the editorial treatments.
+
+**Definitions to keep straight:** The homepage says **10,000+ women employed**. The Impact page says **10,821 women placed** in last-mile logistics and supply chain roles. Mahila Rozgar Maah Edition 4 says **10,000 women reached through mobilisation**. These are different source measures; do not add or equate them. The PDF supplies the **18-city** employment total without the complete city list. It supplies eleven women’s names and cities without their original portraits, narratives or quotes. The map therefore distinguishes published presence, story and research locations, and the story viewer uses a labelled placeholder portrait. Partner classification, asset reuse rights and final CTA destinations also need confirmation before broader publication.
+
+**Before the interview:** Stop a running Vite server with Ctrl+C before reinstalling packages on Windows. Check out `design/editorial-direction`, run `npm.cmd ci --include=dev`, `npm.cmd run lint`, `npm.cmd run build`, then `npm.cmd run dev`. Confirm both routes and the popup on localhost. The public Pages URL serves `main` until this branch is merged and deployed.
 
 ## Cloudflare Pages handoff
 
