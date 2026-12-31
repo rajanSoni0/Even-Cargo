@@ -1,17 +1,19 @@
 import { useEffect, useRef } from 'react'
 import { Outlet, useLocation, useNavigationType } from 'react-router'
-import { navigation, siteName } from '../../content/site.js'
+import { siteName } from '../../content/site.js'
 import Footer from './Footer.jsx'
 import Header from './Header.jsx'
+import useCurrentPage from './useCurrentPage.js'
 
 export default function RootLayout() {
   const { pathname, hash, key } = useLocation()
   const navigationType = useNavigationType()
+  const title = useCurrentPage()?.title ?? siteName
   const previousEntry = useRef(null)
   const main = useRef(null)
 
   useEffect(() => {
-    document.title = navigation.find((item) => item.to === pathname)?.title ?? siteName
+    document.title = title
 
     const previous = previousEntry.current
     previousEntry.current = { key, pathname, hash }
@@ -30,7 +32,7 @@ export default function RootLayout() {
       if (navigationType !== 'POP') window.scrollTo(0, 0)
       main.current?.focus({ preventScroll: true })
     }
-  }, [pathname, hash, key, navigationType])
+  }, [pathname, hash, key, navigationType, title])
 
   return (
     <div className="flex min-h-dvh flex-col">

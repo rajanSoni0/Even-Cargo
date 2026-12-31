@@ -117,3 +117,7 @@ All seven placements and labels come from the PDF. The preview uses the internal
 | Review and deployment | Verify responsive layouts, keyboard navigation and the production build. Obtain release approvals before deploying. | Private review ready. Public deployment awaits approvals. |
 
 The current approval milestone is final review of both rendered pages and the remaining release dependencies.
+
+### Private review regression checks
+
+Production preview in Chromium passed direct loads of `/`, `/impact` and `/impact/` at 320, 390, 768 and 1440 CSS pixels. Checks covered page titles, current links in both navigation areas, horizontal overflow, presence of image alt attributes and a single DM Sans request initiated by HTML. At 1440px with reduced motion enabled, keyboard skip, Explore destination focus, Back and Home focus passed. These checks leave the release dependencies above open.
