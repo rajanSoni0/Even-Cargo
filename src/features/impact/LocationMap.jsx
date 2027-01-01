@@ -29,6 +29,7 @@ const groups = [
 ]
 
 const locations = groups.flatMap(group => group.locations)
+const researchCities = new Set(groups[1].locations.map(({ name }) => name))
 const names = new Intl.ListFormat('en-IN')
 
 function cityDetail(city) {
@@ -41,12 +42,13 @@ function cityDetail(city) {
 }
 
 export default function LocationMap() {
-  const [selected, setSelected] = useState('Delhi')
+  const [selected, setSelected] = useState(null)
+  const selectedResearch = researchCities.has(selected)
 
   function controls(city) {
     return {
       type: 'button',
-      'aria-pressed': selected === city,
+      'aria-pressed': researchCities.has(city) ? selectedResearch : selected === city,
       onClick: () => setSelected(city),
     }
   }
@@ -81,13 +83,17 @@ export default function LocationMap() {
           </div>
         ))}
         <div className="city-detail" role="status" aria-atomic="true">
-          {/* Stack the alternatives so the longest description reserves its space. */}
-          {locations.map(({ name }) => (
-            <div key={name} aria-hidden={selected !== name}>
-              <strong>{name}</strong>
-              <p>{cityDetail(name)}</p>
+          {selectedResearch ? (
+            <div>
+              <strong>GIZ India research · Surat and Bhubaneswar</strong>
+              <p>{cityDetail(selected)}</p>
             </div>
-          ))}
+          ) : selected ? (
+            <div>
+              <strong>{selected}</strong>
+              <p>{cityDetail(selected)}</p>
+            </div>
+          ) : <p>Select a city to see its context.</p>}
         </div>
         <p className="map-credit">
           Approximate locations · Adapted from <a href="https://mapsvg.com/maps/india">MapSVG</a> via @svg-maps/india · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>

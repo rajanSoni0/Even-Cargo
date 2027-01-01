@@ -52,9 +52,7 @@
 .city-options { display: flex; flex-wrap: wrap; gap: .25rem .8rem; }
 .city-options button { min-height: 44px; border-block-end: 1px solid var(--color-border); font-size: .95rem; }
 .city-options button:hover, .city-options button[aria-pressed="true"] { border-color: var(--color-link); color: var(--color-link); }
-.city-detail { display: grid; min-height: 5rem; padding-inline-start: 1rem; border-inline-start: 2px solid var(--color-brand-orange); }
-.city-detail > div { grid-area: 1 / 1; }
-.city-detail > div[aria-hidden="true"] { visibility: hidden; }
+.city-detail { min-height: 5rem; padding-inline-start: 1rem; border-inline-start: 2px solid var(--color-brand-orange); }
 .city-detail strong { color: var(--color-link); font-size: 1.15rem; }
 .map-credit { color: var(--color-muted); font-size: .8rem; }
 
