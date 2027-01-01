@@ -53,6 +53,10 @@ export default function LocationMap() {
 
   return (
     <figure className="location-map">
+      <div className="map-intro">
+        <h3>Places named in the stories and research</h3>
+        <p>Select a pin or city to explore the people and projects behind it.</p>
+      </div>
       <div className="map-stage" role="group" aria-label="City pins">
         <svg viewBox="0 0 612 696" aria-hidden="true">
           <image href={india} width="612" height="696" />
@@ -68,8 +72,6 @@ export default function LocationMap() {
         ))}
       </div>
       <figcaption>
-        <h3>Places named in the stories and research</h3>
-        <p>Select a pin or city to explore the people and projects behind it.</p>
         {groups.map(({ title, target, locations: cities }) => (
           <div key={target}>
             <Link to={target}>{title} <span aria-hidden="true">↓</span></Link>
